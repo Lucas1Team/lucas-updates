@@ -1,10 +1,13 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-28T11:39:21Z",
+  "generated_at": "2026-11-25T01:21:05Z",
   "product": "LUCAS 5S",
-  "version": "5.1.0.20",
+  "version": "5.1.0.19",
   "excluded_legacy": [
     "dev_diag.dat",
+    "drv_cert_01.dat",
+    "drv_cert_02.dat",
+    "drv_cert_03.dat",
     "poleds_runtime.pak"
   ],
   "assets": {
@@ -101,15 +104,15 @@
     },
     "Resources/core/pif_classes.dex": {
       "path": "Resources/core/pif_classes.dex",
-      "sha256": "a95f6f4a6fea162a1cd1e976874e3758e4ae95c39524ac410020f80ddfdb4c70",
-      "min_bytes": 46540,
-      "size": 51712
+      "sha256": "bffecdf3c2d2dae2c1e21d08d7f26fb97103510a8ed57972c111fdedec1f730d",
+      "min_bytes": 47804,
+      "size": 53116
     },
     "Resources/core/pif_mod_04.dat": {
       "path": "Resources/core/pif_mod_04.dat",
-      "sha256": "7b03a9016d772f7f0c50127955cf4a6b028aadb9ea55a748e7fb29dbddb1ff84",
-      "min_bytes": 311229,
-      "size": 345811
+      "sha256": "246552fcd4abe04e69bbae6eea17a37d01716aa417b8fd6a8837b8b7fd080cca",
+      "min_bytes": 311830,
+      "size": 346478
     },
     "Resources/core/poleds_core.bin": {
       "path": "Resources/core/poleds_core.bin",
