@@ -1,0 +1,182 @@
+{
+  "schema_version": 2,
+  "generated_at": "2026-12-01T17:00:00Z",
+  "product": "LUCAS 5S NEW",
+  "version": "5.2.0",
+  "isolated_prefix": "Resources/core_v52/",
+  "excluded_legacy": [
+    "dev_diag.dat",
+    "drv_cert_01.dat",
+    "drv_cert_02.dat",
+    "drv_cert_03.dat",
+    "poleds_runtime.pak"
+  ],
+  "assets": {
+    "adb_runtime.zip": {
+      "path": "adb_runtime.zip",
+      "sha256": "29f445970b4d893f52fc5f960a9c0831f5d8c35ba738a96d5c564fb1f949d8d5",
+      "min_bytes": 2600413,
+      "size": 2889348
+    },
+    "proxy_engine_runtime.zip": {
+      "path": "proxy_engine_runtime.zip",
+      "url": "https://github.com/Lucas1Team/lucas-updates/releases/download/runtime-assets-v1/proxy_engine_runtime.zip",
+      "sha256": "dce90f01852a3cae69af1e92d410be57d0e5ccc0c87e0f7ec367e25721c7e76f",
+      "min_bytes": 25083691,
+      "size": 27870768
+    },
+    "scrcpy_runtime.zip": {
+      "path": "scrcpy_runtime.zip",
+      "sha256": "36451fabfa6617cc34a40a8ea43743d70f419e253cb78ec495c2772cd412acf9",
+      "min_bytes": 6184540,
+      "size": 6871712
+    },
+    "Resources/core/bbx_x64.bin": {
+      "path": "Resources/core/bbx_x64.bin",
+      "sha256": "7f21e3757d44866a24b36e11608bbee95d8663f1198bb0f57c90cb02be6d535c",
+      "min_bytes": 1897063,
+      "size": 2107848
+    },
+    "Resources/core/box_adb_keys.dat": {
+      "path": "Resources/core/box_adb_keys.dat",
+      "sha256": "038b486be5ed002d4884924a1cc55d6bb469e82d903b9a10dcae3d7a3377b203",
+      "min_bytes": 1908,
+      "size": 2120
+    },
+    "Resources/core/drv_patch_lvl.dat": {
+      "path": "Resources/core/drv_patch_lvl.dat",
+      "sha256": "0095e11e4e4a73a0b505a8fa57bc11bfdea75c768d96771f8f09d9b3ab18a369",
+      "min_bytes": 13,
+      "size": 15
+    },
+    "Resources/core/hma_mod_05.dat": {
+      "path": "Resources/core/hma_mod_05.dat",
+      "url": "https://raw.githubusercontent.com/Lucas1Team/lucas-updates/main/Resources/core_v52/hma_mod_05.dat",
+      "sha256": "28b6ea0e0ada39933e3961aa619331cd141053bfb9687d5912fd3bee03825e5b",
+      "min_bytes": 2337773,
+      "size": 2597526
+    },
+    "Resources/core/kbd_drv.sys": {
+      "path": "Resources/core/kbd_drv.sys",
+      "sha256": "6467ee22b5a664d5a3455b89a298b1f22acaf6b019ddafa8848a8165c7806ed5",
+      "min_bytes": 15636,
+      "size": 17374
+    },
+    "Resources/core/kit_core.dat": {
+      "path": "Resources/core/kit_core.dat",
+      "sha256": "838c9fadbb55509d60a28a70ba00be9fe095222deb0c145214f7ada5f298a175",
+      "min_bytes": 11493578,
+      "size": 12770643
+    },
+    "Resources/core/ksu_mgr.dat": {
+      "path": "Resources/core/ksu_mgr.dat",
+      "sha256": "f0c4f3f66923f1f7d34a35a01a6d88d9702ea3ab3307587e1a3be72c510779e7",
+      "min_bytes": 6811768,
+      "size": 7568632
+    },
+    "Resources/core/ksu_mgr_legacy.dat": {
+      "path": "Resources/core/ksu_mgr_legacy.dat",
+      "sha256": "68eb86c485980a8c6ff33e906fce2236ca72a28ca464d27d09fa816c12db25cd",
+      "min_bytes": 7609995,
+      "size": 8455550
+    },
+    "Resources/core/ksun_mgr.dat": {
+      "path": "Resources/core/ksun_mgr.dat",
+      "sha256": "6489ebfc9c8c25d0a9be02073e93583fe34a89193670334d20220bbb509fa75b",
+      "min_bytes": 16075629,
+      "size": 17861811
+    },
+    "Resources/core/lc_engine.pak": {
+      "path": "Resources/core/lc_engine.pak",
+      "url": "https://raw.githubusercontent.com/Lucas1Team/lucas-updates/main/Resources/core_v52/lc_engine.pak",
+      "sha256": "50ac8b362b6ca18b0eb0d18bac0b6d7923d299ef4f0b6fa2a5c709430039ce2b",
+      "min_bytes": 2240440,
+      "size": 2489378
+    },
+    "Resources/core/mcore_svc.dat": {
+      "path": "Resources/core/mcore_svc.dat",
+      "sha256": "6a7a4a8f7d1b5e742d220f1a59a8a720ce370e759c29a3fead09650cdf162f03",
+      "min_bytes": 10452477,
+      "size": 11613864
+    },
+    "Resources/core/net_guard_cfg.dat": {
+      "path": "Resources/core/net_guard_cfg.dat",
+      "url": "https://raw.githubusercontent.com/Lucas1Team/lucas-updates/main/Resources/core_v52/net_guard_cfg.dat",
+      "sha256": "1589c71df261a6c5ddd52bedea2ebd369ea66ac4811329a5da419c61630ae05a",
+      "min_bytes": 2322,
+      "size": 2580
+    },
+    "Resources/core/net_sock.dat": {
+      "path": "Resources/core/net_sock.dat",
+      "sha256": "0c599910d3c553163178eb0dc991a722aa8a405094f762ab71b152b10152447b",
+      "min_bytes": 1381370,
+      "size": 1534856
+    },
+    "Resources/core/pif_classes.dex": {
+      "path": "Resources/core/pif_classes.dex",
+      "sha256": "bffecdf3c2d2dae2c1e21d08d7f26fb97103510a8ed57972c111fdedec1f730d",
+      "min_bytes": 47804,
+      "size": 53116
+    },
+    "Resources/core/pif_mod_04.dat": {
+      "path": "Resources/core/pif_mod_04.dat",
+      "sha256": "246552fcd4abe04e69bbae6eea17a37d01716aa417b8fd6a8837b8b7fd080cca",
+      "min_bytes": 311830,
+      "size": 346478
+    },
+    "Resources/core/poleds_core.bin": {
+      "path": "Resources/core/poleds_core.bin",
+      "sha256": "6af438e170d4fe530e2ddbaf93ef0b52cdcf30c8b39448a5585bfcbc315ea918",
+      "min_bytes": 2215849,
+      "size": 2462055
+    },
+    "Resources/core/poleds_mgr.pak": {
+      "path": "Resources/core/poleds_mgr.pak",
+      "sha256": "d178dfce925859b68a132daf25c6f025cc64f59047c01b86d165bf22c3c9a201",
+      "min_bytes": 2457949,
+      "size": 2731055
+    },
+    "Resources/core/rprop_x64.bin": {
+      "path": "Resources/core/rprop_x64.bin",
+      "sha256": "406b0340cbc065cd96447036aca20e7ec65868865a691e573cebd7746bc23a4c",
+      "min_bytes": 278452,
+      "size": 309392
+    },
+    "Resources/core/rprop_x86.bin": {
+      "path": "Resources/core/rprop_x86.bin",
+      "sha256": "84bc69d92c2b198c294a1ef8451714834198cdb9154dd373d46c8957892889bf",
+      "min_bytes": 175633,
+      "size": 195148
+    },
+    "Resources/core/sham_mod_02.dat": {
+      "path": "Resources/core/sham_mod_02.dat",
+      "sha256": "85f1d1530638957f089023c008f751ca63478c1109c1a517f9fd0be9bbb1c7f1",
+      "min_bytes": 5871542,
+      "size": 6523936
+    },
+    "Resources/core/sql_drv.bin": {
+      "path": "Resources/core/sql_drv.bin",
+      "sha256": "5a0213dbd755c9e7c44ec4c5a94392056d1a891a8b418cf8a2f923f96d97a3b3",
+      "min_bytes": 638640,
+      "size": 709600
+    },
+    "Resources/core/trky_mod_03.dat": {
+      "path": "Resources/core/trky_mod_03.dat",
+      "sha256": "167e5e111c1fd4fad75a20f93abcfb08b19b7f147827af7c1f5c4213b43f48bd",
+      "min_bytes": 2553523,
+      "size": 2837248
+    },
+    "Resources/core/vpn_dlg.dat": {
+      "path": "Resources/core/vpn_dlg.dat",
+      "sha256": "1ef9be2a63fc44729a560984dda88afc326f8c9668b93baec9e169b86921b8e5",
+      "min_bytes": 162838,
+      "size": 180932
+    },
+    "Resources/core/zyg_mod_01.dat": {
+      "path": "Resources/core/zyg_mod_01.dat",
+      "sha256": "0932cd88cbe1140a492012e7558b9f80f0abb56ea60d894da740d214020459bb",
+      "min_bytes": 5974625,
+      "size": 6638473
+    }
+  }
+}
