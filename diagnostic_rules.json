@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ERR_CHANGE_SPOOFER_PROP_EMPTY",
+    "severity": "CRITICAL",
+    "category": "ROM",
+    "title": "Change lỗi: Sai Model / Lệch tên máy / IMEI trống / SELinux trống (Spoofer chưa nạp)",
+    "verdict": "MÔI TRƯỜNG SPOOFER / ZYGISK CHƯA SẴN SÀNG KHI CHANGE",
+    "root_cause": "• Sau khi chạy Change, thiết bị trả về Model sai, tên máy (GDN=, BTDN=) trống, IMEI trắng (EMPTY) hoặc SELinux= trống.\n• Nguyên nhân thường do Zygisk / LSPosed / Modem-Spoofer chưa nạp kịp sau reboot, hoặc thiết bị chưa khởi động hoàn tất / tạm mất quyền su lúc đọc thuộc tính.",
+    "resolution": "1. Bấm nút màu xanh \"▶ Tự Sửa Ngay: Khám & Sửa Lỗi Tự Động (Doctor)\" ở góc dưới trái để kiểm tra & kích hoạt lại Zygisk, LSPosed và Spoofer.\n2. Nếu máy vừa bật Zygisk lần đầu hoặc vừa up ROM: khởi động lại (Reboot) điện thoại 1 lần, đợi lên màn hình chính ổn định 15 giây rồi chạy Change lại.\n3. Nếu vẫn báo IMEI trắng trên Samsung S9/Shannon: chạy thêm \"Cứu Hộ Modem / Baseband S9\" trong Menu Cứu Hộ.",
+    "rescue_action_key": "DOCTOR",
+    "rescue_action_label": "Khám & Sửa Lỗi Tự Động (Doctor)",
+    "any_patterns": [
+      "Sai model:",
+      "Lệch tên máy",
+      "IMEI trắng \\(EMPTY\\)",
+      "Lỗi Modem-Spoofer",
+      "\\[ERR\\]\\s*SELinux=(?:Permissive|Disabled|\\?)?\\s*$",
+      "\\[ERR\\]\\s*KernelSync[^\\r\\n]*Guard=(?:Permissive|Disabled|\\?)?\\s*$",
+      "Change lỗi \\(\\d+.*s\\):.*Sai model"
+    ]
+  }
+]
