@@ -1,0 +1,48 @@
+{
+  "schema_version": 2,
+  "status": "success",
+  "product": "LUCAS_5S_NEW",
+  "channel": "stable",
+  "seq": 5200,
+  "version": "5.2.0",
+  "latest_version": "5.2.0",
+  "exe_sha8": "75964deb",
+  "zip_sha8": "ff020757",
+  "ota_tier": "minor",
+  "ota_mode": "hotfix",
+  "package_type": "zip",
+  "min_required_version": "5.2.0",
+  "min_hotfix_version": "5.2.0",
+  "sha256": "ff0207572a81926dffa6a81d6b7a886db2456b3e91983b230ce80f5ebd922b42",
+  "pkg_size": 3689570,
+  "seal_sha256": "070ae36395dd759305296bdf209f1ef37f5e9eb0cc64dd3a5a69a351294465f3",
+  "updater_sha256": "293690d074a42657c701b7967304a962ca4a6f8b98495fd4b372d5425c623881",
+  "tree_sha256": "b161cd3c524fd0173d93ab59b295ea97c8fc56116b904a8687962c145d39d06f",
+  "rollout_pct": 100,
+  "rollout_salt": "LUCAS_5S_NEW-5.2.0",
+  "notice_days": 0,
+  "effective_utc": "",
+  "max_defer_days": 0,
+  "issued_utc": "2026-12-02T14:20:10Z",
+  "expires_utc": "2027-01-01T14:20:10Z",
+  "download_url": "https://github.com/Lucas1Team/lucas-updates/releases/download/v5.2.0/LUCAS_OTA_LUCAS_5S_NEW_5.2.0_75964deb.zip",
+  "download_url_portable": "https://github.com/Lucas1Team/lucas-updates/releases/download/v5.2.0/LUCAS_OTA_LUCAS_5S_NEW_5.2.0_75964deb.zip",
+  "download_urls": [
+    "https://github.com/Lucas1Team/lucas-updates/releases/download/v5.2.0/LUCAS_OTA_LUCAS_5S_NEW_5.2.0_75964deb.zip"
+  ],
+  "features": [
+    "Khóa lõi v5.2.0: BitMono GD 3 (16/16), bảo vệ Play Integrity 2/3 xanh tự động sau Soft Reboot, ổn định farm & đồng bộ 12 Plug-in"
+  ],
+  "changelog": [
+    "Khóa lõi RC7 BitMono GD 3; chặn TrickyStore trên Android <=12 (SDK<=32); tự làm mới keystore2 sau Soft Reboot (SPIC 2/3 xanh không cần can thiệp tay); ổn định Farm ADB & đồng bộ 12 Plug-in."
+  ],
+  "breaking_summary": "",
+  "breaking_doc_url": "",
+  "ota_payload_b64": "TFVDQVMtT1RBLVYyCnByb2R1Y3Q9TFVDQVNfNVNfTkVXCmNoYW5uZWw9c3RhYmxlCnNlcT01MjAwCnZlcnNpb249NS4yLjAKdGllcj1taW5vcgptaW5fZnJvbV92ZXJzaW9uPTUuMi4wCnBrZ19zaGEyNTY9ZmYwMjA3NTcyYTgxOTI2ZGZmYTZhODFkNmI3YTg4NmRiMjQ1NmIzZTkxOTgzYjIzMGNlODBmNWViZDkyMmI0Mgpwa2dfc2l6ZT0zNjg5NTcwCnNlYWxfc2hhMjU2PTA3MGFlMzYzOTVkZDc1OTMwNTI5NmJkZjIwOWYxZWYzN2Y1ZTllYjBjYzY0ZGQzYTVhNjlhMzUxMjk0NDY1ZjMKdXBkYXRlcl9zaGEyNTY9MjkzNjkwZDA3NGE0MjY1N2M3MDFiNzk2NzMwNGE5NjJjYTRhNmY4Yjk4NDk1ZmQ0YjM3MmQ1NDI1YzYyMzg4MQp0cmVlX3NoYTI1Nj1iMTYxY2QzYzUyNGZkMDE3M2Q5M2FiNTliMjk1ZWE5N2M4ZmM1NjExNmI5MDRhODY4Nzk2MmMxNDVkMzlkMDZmCmlzc3VlZF91dGM9MjAyNi0xMi0wMlQxNDoyMDoxMFoKZXhwaXJlc191dGM9MjAyNy0wMS0wMVQxNDoyMDoxMFoKbm90aWNlX2RheXM9MAplZmZlY3RpdmVfdXRjPQptYXhfZGVmZXJfZGF5cz0wCnJvbGxvdXRfcGN0PTEwMApyb2xsb3V0X3NhbHQ9TFVDQVNfNVNfTkVXLTUuMi4wCm1ldGFfc2hhMjU2PTg4YTExOGNhMzY3MGYwZDFlMWVlOGExZmQ5YWVkM2M3NzY2ZDU5ZTIwNzU1NGZiMThmNzc1YjBhODFlMDFmM2M=",
+  "ota_payload": "LUCAS-OTA-V2\nproduct=LUCAS_5S_NEW\nchannel=stable\nseq=5200\nversion=5.2.0\ntier=minor\nmin_from_version=5.2.0\npkg_sha256=ff0207572a81926dffa6a81d6b7a886db2456b3e91983b230ce80f5ebd922b42\npkg_size=3689570\nseal_sha256=070ae36395dd759305296bdf209f1ef37f5e9eb0cc64dd3a5a69a351294465f3\nupdater_sha256=293690d074a42657c701b7967304a962ca4a6f8b98495fd4b372d5425c623881\ntree_sha256=b161cd3c524fd0173d93ab59b295ea97c8fc56116b904a8687962c145d39d06f\nissued_utc=2026-12-02T14:20:10Z\nexpires_utc=2027-01-01T14:20:10Z\nnotice_days=0\neffective_utc=\nmax_defer_days=0\nrollout_pct=100\nrollout_salt=LUCAS_5S_NEW-5.2.0\nmeta_sha256=88a118ca3670f0d1e1ee8a1fd9aed3c7766d59e207554fb18f775b0a81e01f3c",
+  "ota_sig_b64": "RWOkgCZKGOmaUTC3GeymgqcIyo2228jVbeKrk5/82SPhMEDkjxwzwzy96bDrcpF+rctrcXxMca/aHbrdjUMQlzZ67naX+lxwbpJUCXjqFvr7XZSeQ9vvfUnW0plLP9Oy02f+3qAwA73MkHMUOzQWdK8TgzcWn33N4ArRXM+C4YIf5EpSiOBp69aTvZlDocjI6Op0m/7pTFRZDxiUm3hWMACvECOqiq+MVjfJHWWR58M56Ro8XR1Hv+TdwC7yg+YIovxj+qiJjtG3ZX8s5Ta07N4zioa5pTOqwJ25iRjSaAQND2U2mdGtakqWcm9dm/dz6DdWGGdDkrSa3wxahdiUUw==",
+  "usb_bench_cert_sha256": "57ded1d5a981f4279ad77be4f2b32628591b75ab4d4450cd7e44899fd4673e9e",
+  "usb_bench_devices": [
+    "2174b5ec390d7ece"
+  ]
+}
