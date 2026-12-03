@@ -3,42 +3,42 @@
   "status": "success",
   "product": "LUCAS_5S_NEW",
   "channel": "canary",
-  "seq": 5214,
-  "version": "5.2.5",
-  "latest_version": "5.2.5",
-  "exe_sha8": "7397d3b4",
-  "zip_sha8": "13886cd5",
+  "seq": 5217,
+  "version": "5.2.7",
+  "latest_version": "5.2.7",
+  "exe_sha8": "79347b65",
+  "zip_sha8": "60295c19",
   "ota_tier": "silent_hotfix",
   "ota_mode": "hotfix",
   "package_type": "zip",
   "min_required_version": "5.2.0",
   "min_hotfix_version": "5.2.0",
-  "sha256": "13886cd582b4481e2ed5c2409ebccc67203fb3afeed806292d1626c4ac24e053",
-  "pkg_size": 3777605,
-  "seal_sha256": "9c7a436031e3a88e6bff5e77e2c75ffcd164c9c9ba71058a36dcb1c39292974e",
-  "updater_sha256": "2e3f7989d1737ff18bdee53536fc56f65d0f84486fe8600aa74ee5471f9261ad",
-  "tree_sha256": "c30cd43e4fb0a617494a13bb88d0e5ac1e6a59fba3470b2598dae67eb82ebcb3",
+  "sha256": "60295c1958eec51cfde8918f211ed425eb90a6c31a20cc3de8b1d1b03518265f",
+  "pkg_size": 3787844,
+  "seal_sha256": "23b15e515f21c4e9ce7c5e481f5ae9aa3d498698c6b4161ff412f031ab1517b5",
+  "updater_sha256": "e376df9fabbcb2509fb83a8580dead420ff94abeaafd09ce6523ab3e03782342",
+  "tree_sha256": "e5c2c2b9dbd5ff5935f8869d741e68a079b96e035642062757294a673b9905e7",
   "rollout_pct": 100,
-  "rollout_salt": "LUCAS_5S_NEW-5.2.5",
+  "rollout_salt": "LUCAS_5S_NEW-5.2.7",
   "notice_days": 0,
   "effective_utc": "",
   "max_defer_days": 0,
-  "issued_utc": "2026-12-03T11:32:58Z",
-  "expires_utc": "2027-01-02T11:32:58Z",
-  "download_url": "https://github.com/Lucas1Team/lucas-updates/releases/download/v5.2.5/LUCAS_OTA_LUCAS_5S_NEW_5.2.5_7397d3b4.zip",
-  "download_url_portable": "https://github.com/Lucas1Team/lucas-updates/releases/download/v5.2.5/LUCAS_OTA_LUCAS_5S_NEW_5.2.5_7397d3b4.zip",
+  "issued_utc": "2026-12-03T14:14:19Z",
+  "expires_utc": "2027-01-02T14:14:19Z",
+  "download_url": "https://github.com/Lucas1Team/lucas-updates/releases/download/v5.2.7/LUCAS_OTA_LUCAS_5S_NEW_5.2.7_79347b65.zip",
+  "download_url_portable": "https://github.com/Lucas1Team/lucas-updates/releases/download/v5.2.7/LUCAS_OTA_LUCAS_5S_NEW_5.2.7_79347b65.zip",
   "download_urls": [
-    "https://github.com/Lucas1Team/lucas-updates/releases/download/v5.2.5/LUCAS_OTA_LUCAS_5S_NEW_5.2.5_7397d3b4.zip"
+    "https://github.com/Lucas1Team/lucas-updates/releases/download/v5.2.7/LUCAS_OTA_LUCAS_5S_NEW_5.2.7_79347b65.zip"
   ],
   "features": [
-    "Va loi crash giao dien GraphicsPath.AddArc khi thu nho hoac resize cua so (#BUG-210, REG-094)"
+    "Va dong bo SDT/ICCID/IMSI theo nha mang My; sua bao sai Chua co key sau Change; chong nhay gio tu PC lech nam va chuan hoa thu tu mui gio; noi day va xoa sach du lieu app da chon (#BUG-212/#214, REG-096)"
   ],
   "changelog": [
-    "Va loi crash giao dien GraphicsPath.AddArc khi thu nho hoac resize cua so (#BUG-210, REG-094)"
+    "Va dong bo SDT/ICCID/IMSI theo nha mang My; sua bao sai Chua co key sau Change; chong nhay gio tu PC lech nam va chuan hoa thu tu mui gio; noi day va xoa sach du lieu app da chon (#BUG-212/#214, REG-096)"
   ],
   "breaking_summary": "",
   "breaking_doc_url": "",
-  "ota_payload_b64": "TFVDQVMtT1RBLVYyCnByb2R1Y3Q9TFVDQVNfNVNfTkVXCmNoYW5uZWw9Y2FuYXJ5CnNlcT01MjE0CnZlcnNpb249NS4yLjUKdGllcj1zaWxlbnRfaG90Zml4Cm1pbl9mcm9tX3ZlcnNpb249NS4yLjAKcGtnX3NoYTI1Nj0xMzg4NmNkNTgyYjQ0ODFlMmVkNWMyNDA5ZWJjY2M2NzIwM2ZiM2FmZWVkODA2MjkyZDE2MjZjNGFjMjRlMDUzCnBrZ19zaXplPTM3Nzc2MDUKc2VhbF9zaGEyNTY9OWM3YTQzNjAzMWUzYTg4ZTZiZmY1ZTc3ZTJjNzVmZmNkMTY0YzljOWJhNzEwNThhMzZkY2IxYzM5MjkyOTc0ZQp1cGRhdGVyX3NoYTI1Nj0yZTNmNzk4OWQxNzM3ZmYxOGJkZWU1MzUzNmZjNTZmNjVkMGY4NDQ4NmZlODYwMGFhNzRlZTU0NzFmOTI2MWFkCnRyZWVfc2hhMjU2PWMzMGNkNDNlNGZiMGE2MTc0OTRhMTNiYjg4ZDBlNWFjMWU2YTU5ZmJhMzQ3MGIyNTk4ZGFlNjdlYjgyZWJjYjMKaXNzdWVkX3V0Yz0yMDI2LTEyLTAzVDExOjMyOjU4WgpleHBpcmVzX3V0Yz0yMDI3LTAxLTAyVDExOjMyOjU4Wgpub3RpY2VfZGF5cz0wCmVmZmVjdGl2ZV91dGM9Cm1heF9kZWZlcl9kYXlzPTAKcm9sbG91dF9wY3Q9MTAwCnJvbGxvdXRfc2FsdD1MVUNBU181U19ORVctNS4yLjUKbWV0YV9zaGEyNTY9ZDI3Y2JiM2JjMTM1MzNhYjcwNGY0ZWY1NTk1ZDFmZDVjNTVlODMwOGM0ZTEwNWM1ODEwZjZjNjc0YzZhMjRlZg==",
-  "ota_payload": "LUCAS-OTA-V2\nproduct=LUCAS_5S_NEW\nchannel=canary\nseq=5214\nversion=5.2.5\ntier=silent_hotfix\nmin_from_version=5.2.0\npkg_sha256=13886cd582b4481e2ed5c2409ebccc67203fb3afeed806292d1626c4ac24e053\npkg_size=3777605\nseal_sha256=9c7a436031e3a88e6bff5e77e2c75ffcd164c9c9ba71058a36dcb1c39292974e\nupdater_sha256=2e3f7989d1737ff18bdee53536fc56f65d0f84486fe8600aa74ee5471f9261ad\ntree_sha256=c30cd43e4fb0a617494a13bb88d0e5ac1e6a59fba3470b2598dae67eb82ebcb3\nissued_utc=2026-12-03T11:32:58Z\nexpires_utc=2027-01-02T11:32:58Z\nnotice_days=0\neffective_utc=\nmax_defer_days=0\nrollout_pct=100\nrollout_salt=LUCAS_5S_NEW-5.2.5\nmeta_sha256=d27cbb3bc13533ab704f4ef5595d1fd5c55e8308c4e105c5810f6c674c6a24ef",
-  "ota_sig_b64": "ZdbLkv4KqTwoOdTIx3DE7KqhskHNDfFIPaUTsaa1X+jknyZ3cNebeboz3G5P7thlT5/BQllIbbeAvMEEb5wuqafccuoYibbWmeZcenRFf5LCH6IFNmKwcnjjNb6NWrJOF9PGg1mHr7imJNS1hJMAyZzy3hwwZ4kdECmc0ACeZb8Wqk15ey8x25xTbzvdo/alaRTMrcOB3SdNV2RntfB/35lLS+dW6qDyqw/tPIJMdxYeWK1nHQJw8WVo4cmm0vLS5fzUFc6oEXUNg/dPk5fvBX9gnqe1OMcwDV/iqSFNdSZ/RKjE4TyQADKpZLCbGJ/eOIDTuupwpgny9kK7IZFWFQ=="
+  "ota_payload_b64": "TFVDQVMtT1RBLVYyCnByb2R1Y3Q9TFVDQVNfNVNfTkVXCmNoYW5uZWw9Y2FuYXJ5CnNlcT01MjE3CnZlcnNpb249NS4yLjcKdGllcj1zaWxlbnRfaG90Zml4Cm1pbl9mcm9tX3ZlcnNpb249NS4yLjAKcGtnX3NoYTI1Nj02MDI5NWMxOTU4ZWVjNTFjZmRlODkxOGYyMTFlZDQyNWViOTBhNmMzMWEyMGNjM2RlOGIxZDFiMDM1MTgyNjVmCnBrZ19zaXplPTM3ODc4NDQKc2VhbF9zaGEyNTY9MjNiMTVlNTE1ZjIxYzRlOWNlN2M1ZTQ4MWY1YWU5YWEzZDQ5ODY5OGM2YjQxNjFmZjQxMmYwMzFhYjE1MTdiNQp1cGRhdGVyX3NoYTI1Nj1lMzc2ZGY5ZmFiYmNiMjUwOWZiODNhODU4MGRlYWQ0MjBmZjk0YWJlYWFmZDA5Y2U2NTIzYWIzZTAzNzgyMzQyCnRyZWVfc2hhMjU2PWU1YzJjMmI5ZGJkNWZmNTkzNWY4ODY5ZDc0MWU2OGEwNzliOTZlMDM1NjQyMDYyNzU3Mjk0YTY3M2I5OTA1ZTcKaXNzdWVkX3V0Yz0yMDI2LTEyLTAzVDE0OjE0OjE5WgpleHBpcmVzX3V0Yz0yMDI3LTAxLTAyVDE0OjE0OjE5Wgpub3RpY2VfZGF5cz0wCmVmZmVjdGl2ZV91dGM9Cm1heF9kZWZlcl9kYXlzPTAKcm9sbG91dF9wY3Q9MTAwCnJvbGxvdXRfc2FsdD1MVUNBU181U19ORVctNS4yLjcKbWV0YV9zaGEyNTY9ZjkwOTU0MzkwMDI5NWRjNTNiZGYzY2MwMTBhMDcyMjJjMTI5NWY1NmFmMmViNTc0ZjAzZTk4ZjExM2VmNzhkMA==",
+  "ota_payload": "LUCAS-OTA-V2\nproduct=LUCAS_5S_NEW\nchannel=canary\nseq=5217\nversion=5.2.7\ntier=silent_hotfix\nmin_from_version=5.2.0\npkg_sha256=60295c1958eec51cfde8918f211ed425eb90a6c31a20cc3de8b1d1b03518265f\npkg_size=3787844\nseal_sha256=23b15e515f21c4e9ce7c5e481f5ae9aa3d498698c6b4161ff412f031ab1517b5\nupdater_sha256=e376df9fabbcb2509fb83a8580dead420ff94abeaafd09ce6523ab3e03782342\ntree_sha256=e5c2c2b9dbd5ff5935f8869d741e68a079b96e035642062757294a673b9905e7\nissued_utc=2026-12-03T14:14:19Z\nexpires_utc=2027-01-02T14:14:19Z\nnotice_days=0\neffective_utc=\nmax_defer_days=0\nrollout_pct=100\nrollout_salt=LUCAS_5S_NEW-5.2.7\nmeta_sha256=f909543900295dc53bdf3cc010a07222c1295f56af2eb574f03e98f113ef78d0",
+  "ota_sig_b64": "XUTZ4tEs0mT4oWImMHBhkOs/DPS8Axdb0bi3ILS73Jc6UWTy6Rjn724hTbxTcCV0572aYwLc5ZyzB1GZrFdBai0V2clj59aY7ESosGC2gSPttGUcWby2UuufYVd9jCTEtw77Lk94zssLpueUPUdn2mpYI1JDrk1rtfvGLEAzwxPvLTGJaxS5o2zHXcQETWAz85F/1n9rrWo4L+JUaFKcLNUjLWakJMf4lw/ztMlUm+6SCNovW1dE6hFNbDYLp+uhWGk/9kh5vPxOkCrzNFsQkbTAESQvjR2FuaV4E8dJ93jP0Kp1VVponYFNXTnhVFdLG0Cmb1bhJvfzl+0U/M0nmQ=="
 }
