@@ -1,0 +1,327 @@
+{
+  "schemaVersion": 1,
+  "updatedAtUtc": "2026-12-03T21:41:49Z",
+  "items": [
+    {
+      "key": "samsung",
+      "label": "Samsung (Odin AP / TWRP & Boot)",
+      "brand": "Samsung",
+      "children": [
+        {
+          "key": "samsung_s7_herolte",
+          "label": "Galaxy S7 (SM-G930F/S/K/L — herolte) [TWRP Odin AP]",
+          "brand": "Samsung",
+          "downloadUrl": "https://omnix.io.vn/api/smartroot-asset/samsung/twrp-3.7.0_9-1-herolte.img.tar",
+          "expectedSha256": "94d4552ea7a06216035b83b559847c21b9e948bee956200f19380e88f52965e2",
+          "sizeBytes": 43079680,
+          "notes": "TWRP chính thức cho Galaxy S7 Exynos (herolte). Nạp qua Odin (ô AP) sau khi mở khóa OEM/Bootloader.",
+          "disabled": false
+        },
+        {
+          "key": "samsung_s7e_hero2lte",
+          "label": "Galaxy S7 Edge (SM-G935F/S/K/L — hero2lte) [TWRP Odin AP]",
+          "brand": "Samsung",
+          "downloadUrl": "https://omnix.io.vn/api/smartroot-asset/samsung/twrp-3.7.0_9-1-hero2lte.img.tar",
+          "expectedSha256": "2c3924e8ac49f2245a0ef6eef45529723f1f2c9378eb85297540b4e5a3ecd615",
+          "sizeBytes": 42895360,
+          "notes": "TWRP chính thức cho Galaxy S7 Edge Exynos (hero2lte). Nạp qua Odin (ô AP) sau khi mở khóa OEM/Bootloader.",
+          "disabled": false
+        },
+        {
+          "key": "samsung_s8_dreamlte",
+          "label": "Galaxy S8 (SM-G950F/N — dreamlte) [TWRP Odin AP]",
+          "brand": "Samsung",
+          "downloadUrl": "https://omnix.io.vn/api/smartroot-asset/samsung/twrp-3.7.0_9-0-dreamlte.img.tar",
+          "expectedSha256": "0b3c44b73297657ced4d4cfa5c2f080f5ca8c909bd3956d7b72efdd52d00175b",
+          "sizeBytes": 40529920,
+          "notes": "TWRP chính thức cho Galaxy S8 Exynos (dreamlte). Nạp qua Odin (ô AP) sau khi mở khóa OEM/Bootloader.",
+          "disabled": false
+        },
+        {
+          "key": "samsung_s8p_dream2lte",
+          "label": "Galaxy S8+ (SM-G955F/N — dream2lte) [TWRP Odin AP]",
+          "brand": "Samsung",
+          "downloadUrl": "https://omnix.io.vn/api/smartroot-asset/samsung/twrp-3.7.0_9-0-dream2lte.img.tar",
+          "expectedSha256": "6b86c81304985fb2b115786f30c6e4b8845014aff45ba77e7b709ac92c7a08a5",
+          "sizeBytes": 40550400,
+          "notes": "TWRP chính thức cho Galaxy S8+ Exynos (dream2lte). Nạp qua Odin (ô AP) sau khi mở khóa OEM/Bootloader.",
+          "disabled": false
+        },
+        {
+          "key": "samsung_note8_greatlte",
+          "label": "Galaxy Note 8 (SM-N950F/N — greatlte) [TWRP Odin AP]",
+          "brand": "Samsung",
+          "downloadUrl": "https://omnix.io.vn/api/smartroot-asset/samsung/twrp-3.7.0_9-0-greatlte.img.tar",
+          "expectedSha256": "a6a0b81a0d92e3a77be1de2ca38ed9764b9bfe07651c570262f12555ef9ba691",
+          "sizeBytes": 40509440,
+          "notes": "TWRP chính thức cho Galaxy Note 8 Exynos (greatlte). Nạp qua Odin (ô AP) sau khi mở khóa OEM/Bootloader.",
+          "disabled": false
+        },
+        {
+          "key": "samsung_s9_starlte",
+          "label": "Galaxy S9 (SM-G960F/N — starlte) [TWRP Odin AP]",
+          "brand": "Samsung",
+          "downloadUrl": "https://omnix.io.vn/api/smartroot-asset/samsung/twrp-3.7.0_9-0-starlte.img.tar",
+          "expectedSha256": "9bca5b66f344289a0fa117a813ab73c5c713fc9211e3a5b39b19aed3082b6a9e",
+          "sizeBytes": 42670080,
+          "notes": "TWRP chính thức cho Galaxy S9 Exynos (starlte). Nạp qua Odin (ô AP) sau khi mở khóa OEM/Bootloader.",
+          "disabled": false
+        },
+        {
+          "key": "samsung_s9_g960n_ksu_a10_boot",
+          "label": "Galaxy S9 Hàn (SM-G960N Android 10 — Boot KernelSU sẵn)",
+          "brand": "Samsung",
+          "downloadUrl": "https://omnix.io.vn/api/smartroot-asset/samsung/boot_s9_g960n_ksu_a10.img",
+          "expectedSha256": "88941d04e4c2f56888ce619b3dcc9e40c157ce2f744d972af16cab6525cd32fe",
+          "sizeBytes": 32487440,
+          "notes": "Tệp boot.img tích hợp sẵn KernelSU cho Galaxy S9 Hàn SM-G960N Android 10 (đóng gói/nạp qua TWRP hoặc Odin AP).",
+          "disabled": false
+        },
+        {
+          "key": "samsung_s9p_star2lte",
+          "label": "Galaxy S9+ (SM-G965F/N — star2lte) [TWRP Odin AP]",
+          "brand": "Samsung",
+          "downloadUrl": "https://omnix.io.vn/api/smartroot-asset/samsung/twrp-3.7.0_9-0-star2lte.img.tar",
+          "expectedSha256": "5f3f7354f6552703488a34df2a2b438e9a54ae45c2c98f386ca34c87ef394992",
+          "sizeBytes": 42680320,
+          "notes": "TWRP chính thức cho Galaxy S9+ Exynos (star2lte). Nạp qua Odin (ô AP) sau khi mở khóa OEM/Bootloader.",
+          "disabled": false
+        },
+        {
+          "key": "samsung_note9_crownlte",
+          "label": "Galaxy Note 9 (SM-N960F/N — crownlte) [TWRP Odin AP]",
+          "brand": "Samsung",
+          "downloadUrl": "https://omnix.io.vn/api/smartroot-asset/samsung/twrp-3.7.0_9-0-crownlte.img.tar",
+          "expectedSha256": "7adb0b8a03992f478c4c5c4f8410c72c8be14f0681149bc35862c944780fa29c",
+          "sizeBytes": 42803200,
+          "notes": "TWRP chính thức cho Galaxy Note 9 Exynos (crownlte). Nạp qua Odin (ô AP) sau khi mở khóa OEM/Bootloader.",
+          "disabled": false
+        },
+        {
+          "key": "samsung_s10e_beyond0lte",
+          "label": "Galaxy S10e (SM-G970F/N — beyond0lte) [TWRP Odin AP]",
+          "brand": "Samsung",
+          "downloadUrl": "https://omnix.io.vn/api/smartroot-asset/samsung/twrp-3.7.0_9-2-beyond0lte.img.tar",
+          "expectedSha256": "ed64c9d25e7d5211669147809463d7764fe951a64d3c027f8bc1787ec5cf0bb9",
+          "sizeBytes": 56514560,
+          "notes": "TWRP chính thức cho Galaxy S10e Exynos (beyond0lte). Nạp qua Odin (ô AP) sau khi mở khóa OEM/Bootloader.",
+          "disabled": false
+        },
+        {
+          "key": "samsung_s10_beyond1lte",
+          "label": "Galaxy S10 (SM-G973F/N — beyond1lte) [TWRP Odin AP]",
+          "brand": "Samsung",
+          "downloadUrl": "https://omnix.io.vn/api/smartroot-asset/samsung/twrp-3.7.0_9-1-beyond1lte.img.tar",
+          "expectedSha256": "d2b105f5678b618131ecac7aa963c19eb464a9bb924c04cf1747c3380cabfb12",
+          "sizeBytes": 57374720,
+          "notes": "TWRP chính thức cho Galaxy S10 Exynos (beyond1lte). Nạp qua Odin (ô AP) sau khi mở khóa OEM/Bootloader.",
+          "disabled": false
+        },
+        {
+          "key": "samsung_s10p_beyond2lte",
+          "label": "Galaxy S10+ (SM-G975F/N — beyond2lte) [TWRP Odin AP]",
+          "brand": "Samsung",
+          "downloadUrl": "https://omnix.io.vn/api/smartroot-asset/samsung/twrp-3.7.0_9-2-beyond2lte.img.tar",
+          "expectedSha256": "953ebf2091e72378b08e4c1a2b44e40ab557356253f23255c8c774e1c5dc5b73",
+          "sizeBytes": 57559040,
+          "notes": "TWRP chính thức cho Galaxy S10+ Exynos (beyond2lte). Nạp qua Odin (ô AP) sau khi mở khóa OEM/Bootloader.",
+          "disabled": false
+        },
+        {
+          "key": "samsung_note10_d1",
+          "label": "Galaxy Note 10 (SM-N970F/N — d1) [TWRP Odin AP]",
+          "brand": "Samsung",
+          "downloadUrl": "https://omnix.io.vn/api/smartroot-asset/samsung/twrp-3.7.0_9-1-d1.img.tar",
+          "expectedSha256": "3057504dde7b3620c0ec5429a47ea1e26f14f29b012b06422aa7dac2c94ace76",
+          "sizeBytes": 58316800,
+          "notes": "TWRP chính thức cho Galaxy Note 10 Exynos (d1). Nạp qua Odin (ô AP) sau khi mở khóa OEM/Bootloader.",
+          "disabled": false
+        },
+        {
+          "key": "samsung_note10p_d2s",
+          "label": "Galaxy Note 10+ (SM-N975F/N — d2s) [TWRP Odin AP]",
+          "brand": "Samsung",
+          "downloadUrl": "https://omnix.io.vn/api/smartroot-asset/samsung/twrp-3.7.0_9-1-d2s.img.tar",
+          "expectedSha256": "18e45c729801966f306566181fa16dbf52ee71d72efbb7d48f18e2e8a7a248a2",
+          "sizeBytes": 58961920,
+          "notes": "TWRP chính thức cho Galaxy Note 10+ Exynos (d2s). Nạp qua Odin (ô AP) sau khi mở khóa OEM/Bootloader.",
+          "disabled": false
+        },
+        {
+          "key": "samsung_note10p5g_d2x",
+          "label": "Galaxy Note 10+ 5G (SM-N976N — d2x) [TWRP Odin AP]",
+          "brand": "Samsung",
+          "downloadUrl": "https://omnix.io.vn/api/smartroot-asset/samsung/twrp-3.7.0_9-1-d2x.img.tar",
+          "expectedSha256": "35b127dc2cd4ed9775612c25daf677cfed92e57c89ed896d76a1b066c4b83e74",
+          "sizeBytes": 59136000,
+          "notes": "TWRP chính thức cho Galaxy Note 10+ 5G Exynos (d2x). Nạp qua Odin (ô AP) sau khi mở khóa OEM/Bootloader.",
+          "disabled": false
+        },
+        {
+          "key": "samsung_s20_x1s",
+          "label": "Galaxy S20 (SM-G980F/G981N — x1s) [TWRP Odin AP]",
+          "brand": "Samsung",
+          "downloadUrl": "https://omnix.io.vn/api/smartroot-asset/samsung/twrp-3.7.0_11-0-x1s.img.tar",
+          "expectedSha256": "f6eb9ece9522ae3f28f2f19c2072b807701b37cf6c3b7a08c967e6a9abfc46e4",
+          "sizeBytes": 56340480,
+          "notes": "TWRP chính thức cho Galaxy S20 Exynos (x1s). Nạp qua Odin (ô AP) sau khi mở khóa OEM/Bootloader.",
+          "disabled": false
+        },
+        {
+          "key": "samsung_s20p_y2s",
+          "label": "Galaxy S20+ (SM-G985F/G986N — y2s) [TWRP Odin AP]",
+          "brand": "Samsung",
+          "downloadUrl": "https://omnix.io.vn/api/smartroot-asset/samsung/twrp-3.7.0_11-0-y2s.img.tar",
+          "expectedSha256": "041c70289a78a78d8866b7a6500ab9a07b880890f7d3b632f533c060b87dbe76",
+          "sizeBytes": 57077760,
+          "notes": "TWRP chính thức cho Galaxy S20+ Exynos (y2s). Nạp qua Odin (ô AP) sau khi mở khóa OEM/Bootloader.",
+          "disabled": false
+        },
+        {
+          "key": "samsung_s20u_z3s",
+          "label": "Galaxy S20 Ultra (SM-G988B/N — z3s) [TWRP Odin AP]",
+          "brand": "Samsung",
+          "downloadUrl": "https://omnix.io.vn/api/smartroot-asset/samsung/twrp-3.7.0_11-0-z3s.img.tar",
+          "expectedSha256": "539d704e3499be1fa6de577c0571c115b0dec0367eefbc987faf5f71476c732d",
+          "sizeBytes": 57456640,
+          "notes": "TWRP chính thức cho Galaxy S20 Ultra Exynos (z3s). Nạp qua Odin (ô AP) sau khi mở khóa OEM/Bootloader.",
+          "disabled": false
+        },
+        {
+          "key": "samsung_a52_a52q",
+          "label": "Galaxy A52 4G (SM-A525F — a52q) [TWRP Odin AP]",
+          "brand": "Samsung",
+          "downloadUrl": "https://omnix.io.vn/api/smartroot-asset/samsung/twrp-3.7.1_12-0-a52q.img.tar",
+          "expectedSha256": "6d5066e9e0c9c32ee68e5ccfd9f9f1b143e81974220e650e20388f39b7b72c77",
+          "sizeBytes": 45936640,
+          "notes": "TWRP chính thức cho Galaxy A52 4G (a52q). Nạp qua Odin (ô AP) sau khi mở khóa OEM/Bootloader.",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "key": "google",
+      "label": "Google Pixel (Fastboot TWRP)",
+      "brand": "Google",
+      "children": [
+        {
+          "key": "pixel_3_blueline",
+          "label": "Google Pixel 3 (blueline) [TWRP Fastboot]",
+          "brand": "Google",
+          "downloadUrl": "https://omnix.io.vn/api/smartroot-asset/google/twrp-3.7.1_12-0-blueline.img",
+          "expectedSha256": "ae39fe76735dcac83c317506840d3ec7cb85134414e8363dfa8dcd82948ed84f",
+          "sizeBytes": 67108864,
+          "notes": "TWRP chính thức cho Google Pixel 3 (blueline). Khởi động qua Fastboot: fastboot boot twrp-3.7.1_12-0-blueline.img.",
+          "disabled": false
+        },
+        {
+          "key": "pixel_3xl_crosshatch",
+          "label": "Google Pixel 3 XL (crosshatch) [TWRP Fastboot]",
+          "brand": "Google",
+          "downloadUrl": "https://omnix.io.vn/api/smartroot-asset/google/twrp-3.7.1_12-0-crosshatch.img",
+          "expectedSha256": "a9b49a93ae68be69381ddf57f1810b92f16ab6d19a117fa93726c68857997868",
+          "sizeBytes": 67108864,
+          "notes": "TWRP chính thức cho Google Pixel 3 XL (crosshatch). Khởi động qua Fastboot: fastboot boot twrp-3.7.1_12-0-crosshatch.img.",
+          "disabled": false
+        },
+        {
+          "key": "pixel_3a_sargo",
+          "label": "Google Pixel 3a (sargo) [TWRP Fastboot]",
+          "brand": "Google",
+          "downloadUrl": "https://omnix.io.vn/api/smartroot-asset/google/twrp-3.7.1_12-1-sargo.img",
+          "expectedSha256": "82133ef23effdc4787bc1f08a7854c96638b5d074421c226c02602630f231665",
+          "sizeBytes": 67108864,
+          "notes": "TWRP chính thức cho Google Pixel 3a (sargo). Khởi động qua Fastboot: fastboot boot twrp-3.7.1_12-1-sargo.img.",
+          "disabled": false
+        },
+        {
+          "key": "pixel_3axl_bonito",
+          "label": "Google Pixel 3a XL (bonito) [TWRP Fastboot]",
+          "brand": "Google",
+          "downloadUrl": "https://omnix.io.vn/api/smartroot-asset/google/twrp-3.7.1_12-1-bonito.img",
+          "expectedSha256": "e0781b592354a87ef8369cce36a0ed61e5bd751058d0eadf68c632c3568678d0",
+          "sizeBytes": 67108864,
+          "notes": "TWRP chính thức cho Google Pixel 3a XL (bonito). Khởi động qua Fastboot: fastboot boot twrp-3.7.1_12-1-bonito.img.",
+          "disabled": false
+        },
+        {
+          "key": "pixel_4xl_coral",
+          "label": "Google Pixel 4 XL (coral) [TWRP Fastboot]",
+          "brand": "Google",
+          "downloadUrl": "https://omnix.io.vn/api/smartroot-asset/google/twrp-3.7.1_12-0-coral.img",
+          "expectedSha256": "dea819c36f55fd39f0e281af1a3bdd252a2ff17467e36387e60d7d62c15a0a2d",
+          "sizeBytes": 67108864,
+          "notes": "TWRP chính thức cho Google Pixel 4 XL (coral). Khởi động qua Fastboot: fastboot boot twrp-3.7.1_12-0-coral.img.",
+          "disabled": false
+        },
+        {
+          "key": "pixel_5_redfin",
+          "label": "Google Pixel 5 (redfin) [TWRP Fastboot]",
+          "brand": "Google",
+          "downloadUrl": "https://omnix.io.vn/api/smartroot-asset/google/twrp-3.7.0_11-0-redfin.img",
+          "expectedSha256": "9adc9aae37ef11b1f8e14a828f6442c70f37d508e47090fda2de6292b71869c9",
+          "sizeBytes": 100663296,
+          "notes": "TWRP chính thức cho Google Pixel 5 (redfin). Khởi động qua Fastboot: fastboot boot twrp-3.7.0_11-0-redfin.img.",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "key": "xiaomi",
+      "label": "Xiaomi / Redmi / Poco (Fastboot TWRP)",
+      "brand": "Xiaomi",
+      "children": [
+        {
+          "key": "xiaomi_rn7_lavender",
+          "label": "Redmi Note 7 (lavender) [TWRP Fastboot]",
+          "brand": "Xiaomi",
+          "downloadUrl": "https://omnix.io.vn/api/smartroot-asset/xiaomi/twrp-3.7.0_9-0-lavender.img",
+          "expectedSha256": "77a3b799e9b6748bdbb8352431166a834a547db95884885f1026dfe9167a93fe",
+          "sizeBytes": 35225600,
+          "notes": "TWRP chính thức cho Redmi Note 7 (lavender). Nạp qua Fastboot: fastboot flash recovery twrp-3.7.0_9-0-lavender.img.",
+          "disabled": false
+        },
+        {
+          "key": "xiaomi_rn8_ginkgo",
+          "label": "Redmi Note 8 (ginkgo) [TWRP Fastboot]",
+          "brand": "Xiaomi",
+          "downloadUrl": "https://omnix.io.vn/api/smartroot-asset/xiaomi/twrp-3.7.1_12-0-ginkgo.img",
+          "expectedSha256": "6cc6a6c4819f56bac95de250eeea64e7636e0ff6c0022f2082d5564e9d3c9d5c",
+          "sizeBytes": 67108864,
+          "notes": "TWRP chính thức cho Redmi Note 8 (ginkgo). Nạp qua Fastboot: fastboot flash recovery twrp-3.7.1_12-0-ginkgo.img.",
+          "disabled": false
+        },
+        {
+          "key": "xiaomi_pocof1_beryllium",
+          "label": "Poco F1 (beryllium) [TWRP Fastboot]",
+          "brand": "Xiaomi",
+          "downloadUrl": "https://omnix.io.vn/api/smartroot-asset/xiaomi/twrp-3.7.0_9-0-beryllium.img",
+          "expectedSha256": "04891640b4b53d1f97f031773d0553d8026b8de8e286589a79bc7856b2ff0eb3",
+          "sizeBytes": 40161280,
+          "notes": "TWRP chính thức cho Poco F1 (beryllium). Nạp qua Fastboot: fastboot flash recovery twrp-3.7.0_9-0-beryllium.img.",
+          "disabled": false
+        },
+        {
+          "key": "xiaomi_rn10pro_sweet",
+          "label": "Redmi Note 10 Pro (sweet) [TWRP Fastboot]",
+          "brand": "Xiaomi",
+          "downloadUrl": "https://omnix.io.vn/api/smartroot-asset/xiaomi/twrp-3.7.1_12-0-sweet.img",
+          "expectedSha256": "e92968a9ab9575ddb7a7efe257083f93e811c91911b6ad3dd8ce63df82c5d174",
+          "sizeBytes": 134217728,
+          "notes": "TWRP chính thức cho Redmi Note 10 Pro (sweet). Nạp qua Fastboot: fastboot flash recovery twrp-3.7.1_12-0-sweet.img.",
+          "disabled": false
+        },
+        {
+          "key": "xiaomi_pocox3pro_vayu",
+          "label": "Poco X3 Pro (vayu) [TWRP Fastboot]",
+          "brand": "Xiaomi",
+          "downloadUrl": "https://omnix.io.vn/api/smartroot-asset/xiaomi/twrp-3.7.1_12-0-vayu.img",
+          "expectedSha256": "6523cf413b06eb4f4ab82fdec9501354bc0746e97ca3e829613218e7ffb384bf",
+          "sizeBytes": 134217728,
+          "notes": "TWRP chính thức cho Poco X3 Pro (vayu). Nạp qua Fastboot: fastboot flash recovery twrp-3.7.1_12-0-vayu.img.",
+          "disabled": false
+        }
+      ]
+    }
+  ]
+}
