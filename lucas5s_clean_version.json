@@ -3,7 +3,7 @@
   "status": "success",
   "product": "LUCAS_5S_NEW",
   "channel": "stable",
-  "seq": 5209,
+  "seq": 5210,
   "version": "5.2.3",
   "latest_version": "5.2.3",
   "exe_sha8": "75234cf4",
@@ -23,8 +23,8 @@
   "notice_days": 0,
   "effective_utc": "",
   "max_defer_days": 0,
-  "issued_utc": "2026-12-03T10:07:07Z",
-  "expires_utc": "2027-01-02T10:07:07Z",
+  "issued_utc": "2026-12-03T10:08:19Z",
+  "expires_utc": "2027-01-02T10:08:19Z",
   "download_url": "https://github.com/Lucas1Team/lucas-updates/releases/download/v5.2.3/LUCAS_OTA_LUCAS_5S_NEW_STABLE_5.2.3_75234cf4.zip",
   "download_url_portable": "https://github.com/Lucas1Team/lucas-updates/releases/download/v5.2.3/LUCAS_OTA_LUCAS_5S_NEW_STABLE_5.2.3_75234cf4.zip",
   "download_urls": [
@@ -38,7 +38,7 @@
   ],
   "breaking_summary": "",
   "breaking_doc_url": "",
-  "ota_payload_b64": "TFVDQVMtT1RBLVYyCnByb2R1Y3Q9TFVDQVNfNVNfTkVXCmNoYW5uZWw9c3RhYmxlCnNlcT01MjA5CnZlcnNpb249NS4yLjMKdGllcj1zaWxlbnRfaG90Zml4Cm1pbl9mcm9tX3ZlcnNpb249NS4yLjAKcGtnX3NoYTI1Nj02MWY3MjZjZTExYThkMjMxNWFiMWQ5MTRiMzExNGFiMGNkZmVmMTQwZjU3ZGEwMmY1YjNmNTNmMzRlM2I0OWFkCnBrZ19zaXplPTM3Nzc0NTEKc2VhbF9zaGEyNTY9Y2NlMmU4ZTE0NjA0OWNlOGFhNThmYTA2NmY5NWM3YjkwZDEyMTk3ODI4OGQxOGY4ZTY0OTU5MTQ5NWMwZjRmNAp1cGRhdGVyX3NoYTI1Nj0xMGE0ZWI0NWY4M2M4MjBhNzMxYjEyODM2Mjg4OTAzMTNlZTVmOTkzNTUxNDFjM2QzNzU5ZDA4Zjk4NDBiOWM3CnRyZWVfc2hhMjU2PTMyMjEyNTk4YWZkODkxNmVlNGJiYjZiYzg3MDcyZGIxMTI0ODBjYmQwMjIyN2NjYmM4ODMzNzI3YjA5NDcyM2QKaXNzdWVkX3V0Yz0yMDI2LTEyLTAzVDEwOjA3OjA3WgpleHBpcmVzX3V0Yz0yMDI3LTAxLTAyVDEwOjA3OjA3Wgpub3RpY2VfZGF5cz0wCmVmZmVjdGl2ZV91dGM9Cm1heF9kZWZlcl9kYXlzPTAKcm9sbG91dF9wY3Q9MTAwCnJvbGxvdXRfc2FsdD1MVUNBU181U19ORVctNS4yLjMKbWV0YV9zaGEyNTY9NGY0ZjU3NmQ3MjAyNmQxNzdlYmNmN2JhOTUxOGU2OTVmZjJlNmM3NjJmNDg2MjhkZjQzMGI3MGQ5ZTY1MmQwNw==",
-  "ota_payload": "LUCAS-OTA-V2\nproduct=LUCAS_5S_NEW\nchannel=stable\nseq=5209\nversion=5.2.3\ntier=silent_hotfix\nmin_from_version=5.2.0\npkg_sha256=61f726ce11a8d2315ab1d914b3114ab0cdfef140f57da02f5b3f53f34e3b49ad\npkg_size=3777451\nseal_sha256=cce2e8e146049ce8aa58fa066f95c7b90d121978288d18f8e649591495c0f4f4\nupdater_sha256=10a4eb45f83c820a731b1283628890313ee5f99355141c3d3759d08f9840b9c7\ntree_sha256=32212598afd8916ee4bbb6bc87072db112480cbd02227ccbc8833727b094723d\nissued_utc=2026-12-03T10:07:07Z\nexpires_utc=2027-01-02T10:07:07Z\nnotice_days=0\neffective_utc=\nmax_defer_days=0\nrollout_pct=100\nrollout_salt=LUCAS_5S_NEW-5.2.3\nmeta_sha256=4f4f576d72026d177ebcf7ba9518e695ff2e6c762f48628df430b70d9e652d07",
-  "ota_sig_b64": "kUpjaIfZf44SxEyFefxbTvvnwdvAyFMtO9NzzFn9FU8zIc7+Mj/Ujc2uiRkQgHYkQKlrqr/OFtDfWukOWc2n/hY3JdHdLfe+JgYQcmKQMf7W+m2Hot26wZKQ3A9WAsGAtD7shRXrVBy956m6clNIDEuO9fvRN1+RdK9sl2KFLoMxWlFgKBwLssjd/I5GQkcGqG+JyAqJQhCl9OO4+FFofQGG3TLshvWjwb88BjEcmUrot2MN2iityu7knALcEEnYekveDo08K0dwDesR+m1pXPqlcYc4VJICTXNE/+SvBnRNgUYGG4IKsWsElZERO21cN8ZxMt4K4JWMamDhqz9Fyw=="
+  "ota_payload_b64": "TFVDQVMtT1RBLVYyCnByb2R1Y3Q9TFVDQVNfNVNfTkVXCmNoYW5uZWw9c3RhYmxlCnNlcT01MjEwCnZlcnNpb249NS4yLjMKdGllcj1zaWxlbnRfaG90Zml4Cm1pbl9mcm9tX3ZlcnNpb249NS4yLjAKcGtnX3NoYTI1Nj02MWY3MjZjZTExYThkMjMxNWFiMWQ5MTRiMzExNGFiMGNkZmVmMTQwZjU3ZGEwMmY1YjNmNTNmMzRlM2I0OWFkCnBrZ19zaXplPTM3Nzc0NTEKc2VhbF9zaGEyNTY9Y2NlMmU4ZTE0NjA0OWNlOGFhNThmYTA2NmY5NWM3YjkwZDEyMTk3ODI4OGQxOGY4ZTY0OTU5MTQ5NWMwZjRmNAp1cGRhdGVyX3NoYTI1Nj0xMGE0ZWI0NWY4M2M4MjBhNzMxYjEyODM2Mjg4OTAzMTNlZTVmOTkzNTUxNDFjM2QzNzU5ZDA4Zjk4NDBiOWM3CnRyZWVfc2hhMjU2PTMyMjEyNTk4YWZkODkxNmVlNGJiYjZiYzg3MDcyZGIxMTI0ODBjYmQwMjIyN2NjYmM4ODMzNzI3YjA5NDcyM2QKaXNzdWVkX3V0Yz0yMDI2LTEyLTAzVDEwOjA4OjE5WgpleHBpcmVzX3V0Yz0yMDI3LTAxLTAyVDEwOjA4OjE5Wgpub3RpY2VfZGF5cz0wCmVmZmVjdGl2ZV91dGM9Cm1heF9kZWZlcl9kYXlzPTAKcm9sbG91dF9wY3Q9MTAwCnJvbGxvdXRfc2FsdD1MVUNBU181U19ORVctNS4yLjMKbWV0YV9zaGEyNTY9NGY0ZjU3NmQ3MjAyNmQxNzdlYmNmN2JhOTUxOGU2OTVmZjJlNmM3NjJmNDg2MjhkZjQzMGI3MGQ5ZTY1MmQwNw==",
+  "ota_payload": "LUCAS-OTA-V2\nproduct=LUCAS_5S_NEW\nchannel=stable\nseq=5210\nversion=5.2.3\ntier=silent_hotfix\nmin_from_version=5.2.0\npkg_sha256=61f726ce11a8d2315ab1d914b3114ab0cdfef140f57da02f5b3f53f34e3b49ad\npkg_size=3777451\nseal_sha256=cce2e8e146049ce8aa58fa066f95c7b90d121978288d18f8e649591495c0f4f4\nupdater_sha256=10a4eb45f83c820a731b1283628890313ee5f99355141c3d3759d08f9840b9c7\ntree_sha256=32212598afd8916ee4bbb6bc87072db112480cbd02227ccbc8833727b094723d\nissued_utc=2026-12-03T10:08:19Z\nexpires_utc=2027-01-02T10:08:19Z\nnotice_days=0\neffective_utc=\nmax_defer_days=0\nrollout_pct=100\nrollout_salt=LUCAS_5S_NEW-5.2.3\nmeta_sha256=4f4f576d72026d177ebcf7ba9518e695ff2e6c762f48628df430b70d9e652d07",
+  "ota_sig_b64": "EP27RYrs4Td/AtXT6SunqTGJnFwacDlrn9lxnCA3gwteDAdcU+lM3l6u3//oMG4ZH8TR2T54s0R7A45wrstjwoeUtoKl8sZhOdWJvwYrD5guzLoH4KKx+r7bzlp2Gwm1mPnckx9mQPLgQ1zGg7cF06G1fP2bYs2cn9uGFgimz/9YZvDQRZtDuDiqhRzK+ycSmIizxDpkiHG42dEHhigmUWxfDltjdnQfowqPIJhR5DnReiqg62wFdsO+aKuugFihLM/rA5dl5cxgIlh5YFOJzTKdGFOPsLpbZhd2E1YIVLmbMvLe0sXQpKhFqzUavY2X07U1Oebfaygm3b2mYQeaTQ=="
 }
