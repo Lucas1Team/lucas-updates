@@ -136,6 +136,12 @@
       "min_bytes": 2457949,
       "size": 2731055
     },
+    "Resources/core/redsocks_arm32.bin": {
+      "path": "Resources/core/redsocks_arm32.bin",
+      "sha256": "8354f866b3820fe4f37c31306f93839a6cb214138698d2a5e3366cf3492e8adf",
+      "min_bytes": 79390,
+      "size": 88212
+    },
     "Resources/core/rprop_x64.bin": {
       "path": "Resources/core/rprop_x64.bin",
       "sha256": "406b0340cbc065cd96447036aca20e7ec65868865a691e573cebd7746bc23a4c",
