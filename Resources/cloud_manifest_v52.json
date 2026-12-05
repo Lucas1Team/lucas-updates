@@ -89,9 +89,9 @@
     "Resources/core/lc_engine.pak": {
       "path": "Resources/core/lc_engine.pak",
       "url": "https://raw.githubusercontent.com/Lucas1Team/lucas-updates/main/Resources/core_v52/lc_engine.pak",
-      "sha256": "50ac8b362b6ca18b0eb0d18bac0b6d7923d299ef4f0b6fa2a5c709430039ce2b",
-      "min_bytes": 2240440,
-      "size": 2489378
+      "sha256": "464c5383f0d38da5836fa5ad3ad6f80060357706d4aac52bd334e47a05a088fb",
+      "min_bytes": 2241502,
+      "size": 2490558
     },
     "Resources/core/mcore_svc.dat": {
       "path": "Resources/core/mcore_svc.dat",
