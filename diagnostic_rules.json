@@ -18,5 +18,24 @@
       "\\[ERR\\]\\s*KernelSync[^\\r\\n]*Guard=(?:Permissive|Disabled|\\?)?\\s*$",
       "Change lỗi \\(\\d+.*s\\):.*Sai model"
     ]
+  },
+  {
+    "id": "ERR_ROM_COMPANION_SAFETY_GUARD",
+    "severity": "WARNING",
+    "category": "ROM",
+    "title": "ROM tùy biến có chốt chống ghi (BrickTrap / Safety-Guard) — đã khóa Change để bảo vệ máy",
+    "verdict": "CHẾ ĐỘ ĐỒNG HÀNH AN TOÀN (KHÓA GHI HỆ THỐNG CHỐNG BRICK)",
+    "root_cause": "• Thiết bị đang chạy ROM tùy biến đặc thù (như Super Phone Farm Mod / LogaRom) có chốt bảo vệ chống ghi phân vùng (BRICK_TRAP_SEAL_DETECTED).\n• LUCAS chủ động bật Chế độ Đồng hành An toàn và dừng bước Change để giữ nguyên ROM, tránh nguy cơ brick hoặc treo Recovery (không phải lỗi Proxy hay lỗi tool).",
+    "resolution": "1. Tiếp tục sử dụng bình thường các tính năng không ghi hệ thống: Scrcpy, Proxy, Auto UI trên dàn máy hiện tại.\n2. Không cần chạy lặp lại Doctor hoặc 1-Click Setup nhiều lần trên ROM có chốt BrickTrap vì cơ chế bảo vệ chống ghi của ROM sẽ luôn khóa Change.\n3. Nếu cần chạy Change đầy đủ (đổi thông số + Play Integrity 2 tick), cần chuyển thiết bị sang ROM gốc (Stock OEM) hoặc ROM sạch được hỗ trợ trước khi chạy lại Setup.",
+    "rescue_action_key": "",
+    "rescue_action_label": "",
+    "any_patterns": [
+      "BRICK_TRAP_SEAL_DETECTED",
+      "SUPERPHONE_MOD_COMPANION_LOCKED",
+      "TIER_C_LOGA_ROM_COMPANION_ONLY",
+      "Chế độ Đồng hành An toàn\\s*\\((?:BrickTrap|LockedRomFamily|UnknownForeignRom|TierNotFieldProven)\\)",
+      "SAFETY-GUARD.{0,12}Cảnh báo ROM đặc thù",
+      "SW-BLOCKED\\s*\\((?:BRICK_TRAP_SEAL_DETECTED|SUPERPHONE_MOD_COMPANION_LOCKED|TIER_C_LOGA_ROM_COMPANION_ONLY)\\)"
+    ]
   }
 ]
