@@ -104,15 +104,15 @@
     },
     "Resources/core/pif_classes.dex": {
       "path": "Resources/core/pif_classes.dex",
-      "sha256": "bffecdf3c2d2dae2c1e21d08d7f26fb97103510a8ed57972c111fdedec1f730d",
-      "min_bytes": 47804,
-      "size": 53116
+      "sha256": "b62e9e01c479cd713b052140c103a660ecd913832c9bbc2c2cb1cacc063f6f0b",
+      "min_bytes": 49017,
+      "size": 54464
     },
     "Resources/core/pif_mod_04.dat": {
       "path": "Resources/core/pif_mod_04.dat",
-      "sha256": "246552fcd4abe04e69bbae6eea17a37d01716aa417b8fd6a8837b8b7fd080cca",
-      "min_bytes": 311830,
-      "size": 346478
+      "sha256": "28b2e7402ce07425fad4093c29e2c539bf5d11935dd35f2d93bade7e6023de14",
+      "min_bytes": 312359,
+      "size": 347066
     },
     "Resources/core/poleds_core.bin": {
       "path": "Resources/core/poleds_core.bin",
