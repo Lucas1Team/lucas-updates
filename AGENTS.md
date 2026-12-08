@@ -1,7 +1,12 @@
+<!-- [Update: 07/12/2026 17:53] Bo sung phan quyen chot phat hanh: chi phien SS chot OTA ban chinh 5S; luong phu chi chot Plug-in va cong tac. -->
 <!-- [Update: 04/11/2026 11:35]
 Tích hợp cấu hình Agent Memory (agentmemory) đồng bộ toàn hệ sinh thái -->
 
 # Hướng dẫn Agent (Agent Guidelines)
+
+## Phân Quyền Chốt Phát Hành (Bất Biến từ 07/12/2026)
+- **Chỉ phiên `SS`** (`HEAD Quater`, `c8a4e8fa-c925-4999-940d-a8f216ad2cd4`) được phép chốt phát hành manifest OTA bản chính `5S` (`lucas5s_clean_version.json`, `canary_clean_version.json`).
+- **Các luồng phụ** chỉ được chốt phát hành **Plug-in (`.lpkg`)** và **công tắc (`*_target`)** khi đạt kiểm chứng và được Sếp duyệt; mọi thay đổi Core `5S` bàn giao về `SS`.
 
 <!-- agentmemory:start -->
 ## Agent memory (agentmemory) & Cơ chế Tự Động Thiết Lập (Auto Bootstrap)
