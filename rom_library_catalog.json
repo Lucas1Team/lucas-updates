@@ -1,6 +1,6 @@
 {
   "schema": "lucas_rom_library_v1",
-  "updated": "17/12/2026 19:56",
+  "updated": "18/12/2026 03:55",
   "models": [
     {
       "id": "s9_n",
@@ -127,9 +127,9 @@
       "title": "S9-N (V2.0SPE)",
       "subtitle": "SM-G960N",
       "badge": "A12L V2.0SPE",
-      "size_label": "1.64 GB",
+      "size_label": "1.68 GB",
       "file_name": "Lucas_for_S9_SM-G960N_A12L_V2.0SPE_1Boot_1Click.zip",
-      "description": "Galaxy S9 Korea (Exynos 9810) • Android 12L • V2.0SPE Sàn Cam • 1Boot 1Click",
+      "description": "Galaxy S9 Korea (Exynos 9810) • Android 12L • V2.0SPE (0-Spoofer / WebView 159) • 1Boot 1Click",
       "drive_url": "https://drive.google.com/file/d/1CV-z8br6jnGSvMeAV25LuB3qp7-qUAJY/view?usp=sharing"
     },
     {
@@ -137,9 +137,9 @@
       "title": "S9-F (V2.0SPE)",
       "subtitle": "SM-G960F",
       "badge": "A12L V2.0SPE",
-      "size_label": "1.64 GB",
+      "size_label": "1.68 GB",
       "file_name": "Lucas_for_S9_SM-G960F_A12L_V2.0SPE_1Boot_1Click.zip",
-      "description": "Galaxy S9 Global (Exynos 9810) • Android 12L • V2.0SPE Sàn Cam • 1Boot 1Click",
+      "description": "Galaxy S9 Global (Exynos 9810) • Android 12L • V2.0SPE (0-Spoofer / WebView 159) • 1Boot 1Click",
       "drive_url": "https://drive.google.com/file/d/12I7YCSQlZ6xrqF4E-XC0ayOIf-fbEH1v/view?usp=sharing"
     },
     {
