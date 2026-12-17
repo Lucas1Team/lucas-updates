@@ -1,6 +1,6 @@
 {
   "schema": "lucas_rom_library_v1",
-  "updated": "17/12/2026 17:40",
+  "updated": "17/12/2026 19:56",
   "models": [
     {
       "id": "s9_n",
@@ -141,6 +141,26 @@
       "file_name": "Lucas_for_S9_SM-G960F_A12L_V2.0SPE_1Boot_1Click.zip",
       "description": "Galaxy S9 Global (Exynos 9810) • Android 12L • V2.0SPE Sàn Cam • 1Boot 1Click",
       "drive_url": "https://drive.google.com/file/d/12I7YCSQlZ6xrqF4E-XC0ayOIf-fbEH1v/view?usp=sharing"
+    },
+    {
+      "id": "note8_n",
+      "title": "Note 8/N",
+      "subtitle": "SM-N950N",
+      "badge": "A11 v2.0",
+      "size_label": "1.11 GB",
+      "file_name": "Lucas_for_Note8_SM-N950N_A11_v2.0_1Boot_1Click.zip",
+      "description": "Galaxy Note 8 Korea (Exynos 8895) • Android 11 • FRP Guard • 1Boot 1Click",
+      "drive_url": "https://drive.google.com/file/d/1yoRrQw0YPpRA7m1kjWBX6cfNodFV3slB/view?usp=sharing"
+    },
+    {
+      "id": "note8_f",
+      "title": "Note 8/F",
+      "subtitle": "SM-N950F",
+      "badge": "A11 v2.0",
+      "size_label": "1.11 GB",
+      "file_name": "Lucas_for_Note8_SM-N950F_A11_v2.0_1Boot_1Click.zip",
+      "description": "Galaxy Note 8 Global (Exynos 8895) • Android 11 • FRP Guard • 1Boot 1Click",
+      "drive_url": "https://drive.google.com/file/d/1ycEG-JFEowkHZJy_01lOUS_GdUMHBcrk/view?usp=sharing"
     }
   ]
 }
