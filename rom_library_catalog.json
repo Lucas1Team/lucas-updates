@@ -1,0 +1,146 @@
+{
+  "schema": "lucas_rom_library_v1",
+  "updated": "17/12/2026 17:40",
+  "models": [
+    {
+      "id": "s9_n",
+      "title": "S9-N",
+      "subtitle": "SM-G960N",
+      "badge": "A12L v2.0.5",
+      "size_label": "1.64 GB",
+      "file_name": "Lucas_for_S9_SM-G960N_A12L_v2.0_1Boot_1Click.zip",
+      "description": "Galaxy S9 Korea (Exynos 9810) • Android 12L • v2.0.5 FRP Fix • 1Boot 1Click",
+      "drive_url": "https://drive.google.com/file/d/1v0HplPr6mUl5pTqBMHpdj6ZEXvCMpPYt/view?usp=sharing"
+    },
+    {
+      "id": "s9_f",
+      "title": "S9-F",
+      "subtitle": "SM-G960F",
+      "badge": "A12L v2.0.5",
+      "size_label": "1.64 GB",
+      "file_name": "Lucas_for_S9_SM-G960F_A12L_v2.0_1Boot_1Click.zip",
+      "description": "Galaxy S9 Global (Exynos 9810) • Android 12L • v2.0.5 FRP Fix • 1Boot 1Click",
+      "drive_url": "https://drive.google.com/file/d/1honmlo1ldCb1lAWuMdYFjj9h6BBJ07cm/view?usp=sharing"
+    },
+    {
+      "id": "s9plus_n",
+      "title": "S9+ N",
+      "subtitle": "SM-G965N",
+      "badge": "A12L v2.0.5",
+      "size_label": "1.64 GB",
+      "file_name": "Lucas_for_S9Plus_SM-G965N_A12L_v2.0_1Boot_1Click.zip",
+      "description": "Galaxy S9+ Korea (Exynos 9810) • Android 12L • v2.0.5 FRP Fix • 1Boot 1Click",
+      "drive_url": "https://drive.google.com/file/d/1gKVQtDakCUVceVYvKZkmxFD984vRBuhn/view?usp=sharing"
+    },
+    {
+      "id": "s9plus_f",
+      "title": "S9+ F",
+      "subtitle": "SM-G965F",
+      "badge": "A12L v2.0.5",
+      "size_label": "1.64 GB",
+      "file_name": "Lucas_for_S9Plus_SM-G965F_A12L_v2.0_1Boot_1Click.zip",
+      "description": "Galaxy S9+ Global (Exynos 9810) • Android 12L • v2.0.5 FRP Fix • 1Boot 1Click",
+      "drive_url": "https://drive.google.com/file/d/1yWpDzS6ANcwBYavF1O9E5VwAm0Q6x_Rt/view?usp=sharing"
+    },
+    {
+      "id": "pixel_3a",
+      "title": "Pixel 3a",
+      "subtitle": "sargo",
+      "badge": "A12L v2.0",
+      "size_label": "3.65 GB",
+      "file_name": "Lucas_for_Pixel3a_sargo_A12L_v2.0_1Boot_1Click.zip",
+      "description": "Google Pixel 3a (Snapdragon 670) • Android 12L • 1Boot 1Click",
+      "drive_url": "https://drive.google.com/file/d/1XXzNg7tRQlSt8DCFQgV1pROWYVfY_pAE/view?usp=sharing"
+    },
+    {
+      "id": "pixel_4xl",
+      "title": "Pixel 4 XL",
+      "subtitle": "coral",
+      "badge": "A12L v2.0",
+      "size_label": "4.32 GB",
+      "file_name": "Lucas_for_Pixel4XL_coral_A12L_v2.0_1Boot_1Click.zip",
+      "description": "Google Pixel 4 XL (Snapdragon 855) • Android 12L • 1Boot 1Click",
+      "drive_url": "https://drive.google.com/file/d/1DhnHmn8-wOiWb_ty3zZCM__JHqw9T4sm/view?usp=sharing"
+    },
+    {
+      "id": "j7_prime",
+      "title": "J7 Prime",
+      "subtitle": "SM-G610F",
+      "badge": "A10 v2.0.2",
+      "size_label": "0.85 GB",
+      "file_name": "Lucas_for_J7Prime_G610F_A10_v2.0_1Boot_1Click.zip",
+      "description": "Galaxy J7 Prime (Exynos 7870) • Android 10 • v2.0.2 FRP Fix • Headless Box 1Boot",
+      "drive_url": "https://drive.google.com/file/d/1aUQ9DuGXqWguzBY3CDepOBDc014rrZnP/view?usp=sharing"
+    },
+    {
+      "id": "s9_n_a13_beta",
+      "title": "S9-N (A13)",
+      "subtitle": "SM-G960N",
+      "badge": "A13 v2.0 Beta",
+      "size_label": "1.54 GB",
+      "file_name": "Lucas_for_S9_SM-G960N_A13_v2.0_Beta_1Boot_1Click.zip",
+      "description": "Galaxy S9 Korea (Exynos 9810) • Android 13 Beta (Tester) • 1Boot 1Click",
+      "drive_url": "https://drive.google.com/file/d/12YzKeaN1XRlQnaJwGm11xue-9POoIBt-/view?usp=sharing"
+    },
+    {
+      "id": "s8_n",
+      "title": "S8-N",
+      "subtitle": "SM-G950N",
+      "badge": "A11 v2.0",
+      "size_label": "1.10 GB",
+      "file_name": "Lucas_for_S8_SM-G950N_A11_v2.0_1Boot_1Click.zip",
+      "description": "Galaxy S8 Korea (Exynos 8895) • Android 11 • FRP Guard • 1Boot 1Click",
+      "drive_url": "https://drive.google.com/file/d/1ZJ3oujBLfYAvjRjrGTfyHR1BXj5b35_2/view?usp=sharing"
+    },
+    {
+      "id": "s8_f",
+      "title": "S8-F",
+      "subtitle": "SM-G950F",
+      "badge": "A11 v2.0",
+      "size_label": "1.10 GB",
+      "file_name": "Lucas_for_S8_SM-G950F_A11_v2.0_1Boot_1Click.zip",
+      "description": "Galaxy S8 Global (Exynos 8895) • Android 11 • FRP Guard • 1Boot 1Click",
+      "drive_url": "https://drive.google.com/file/d/1QmIF7VWNZOkG1OSWh9Cd3TjE5ir6HNlO/view?usp=sharing"
+    },
+    {
+      "id": "j7pro_g",
+      "title": "J7 Pro G",
+      "subtitle": "SM-J730G",
+      "badge": "A10 v2.0",
+      "size_label": "0.92 GB",
+      "file_name": "Lucas_for_J7Pro_SM-J730G_A10_v2.0_1Boot_1Click.zip",
+      "description": "Galaxy J7 Pro Asia (Exynos 7870) • Android 10 • FRP Guard • 1Boot 1Click",
+      "drive_url": "https://drive.google.com/file/d/1jAZmHHBs4xTiVdDQ0sUG2IForeLJz58e/view?usp=sharing"
+    },
+    {
+      "id": "j7pro_f",
+      "title": "J7 Pro F",
+      "subtitle": "SM-J730F",
+      "badge": "A10 v2.0",
+      "size_label": "0.92 GB",
+      "file_name": "Lucas_for_J7Pro_SM-J730F_A10_v2.0_1Boot_1Click.zip",
+      "description": "Galaxy J7 Pro Global (Exynos 7870) • Android 10 • FRP Guard • 1Boot 1Click",
+      "drive_url": "https://drive.google.com/file/d/17kNXPpEwyoUn9j7AbkLQSUcHzwE2nGoj/view?usp=sharing"
+    },
+    {
+      "id": "s9_n_v20spe",
+      "title": "S9-N (V2.0SPE)",
+      "subtitle": "SM-G960N",
+      "badge": "A12L V2.0SPE",
+      "size_label": "1.64 GB",
+      "file_name": "Lucas_for_S9_SM-G960N_A12L_V2.0SPE_1Boot_1Click.zip",
+      "description": "Galaxy S9 Korea (Exynos 9810) • Android 12L • V2.0SPE Sàn Cam • 1Boot 1Click",
+      "drive_url": "https://drive.google.com/file/d/1CV-z8br6jnGSvMeAV25LuB3qp7-qUAJY/view?usp=sharing"
+    },
+    {
+      "id": "s9_f_v20spe",
+      "title": "S9-F (V2.0SPE)",
+      "subtitle": "SM-G960F",
+      "badge": "A12L V2.0SPE",
+      "size_label": "1.64 GB",
+      "file_name": "Lucas_for_S9_SM-G960F_A12L_V2.0SPE_1Boot_1Click.zip",
+      "description": "Galaxy S9 Global (Exynos 9810) • Android 12L • V2.0SPE Sàn Cam • 1Boot 1Click",
+      "drive_url": "https://drive.google.com/file/d/12I7YCSQlZ6xrqF4E-XC0ayOIf-fbEH1v/view?usp=sharing"
+    }
+  ]
+}
