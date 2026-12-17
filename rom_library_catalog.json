@@ -161,6 +161,46 @@
       "file_name": "Lucas_for_Note8_SM-N950F_A11_v2.0_1Boot_1Click.zip",
       "description": "Galaxy Note 8 Global (Exynos 8895) • Android 11 • FRP Guard • 1Boot 1Click",
       "drive_url": "https://drive.google.com/file/d/1ycEG-JFEowkHZJy_01lOUS_GdUMHBcrk/view?usp=sharing"
+    },
+    {
+      "id": "note10_f",
+      "title": "Note 10/F",
+      "subtitle": "SM-N970F",
+      "badge": "A13 v2.0",
+      "size_label": "1.60 GB",
+      "file_name": "Lucas_for_Note10_SM-N970F_A13_v2.0_1Boot_1Click.zip",
+      "description": "Galaxy Note 10 Global (Exynos 9825) • Android 13 • KSU v1.0.3 + SuSFS • 1Boot 1Click",
+      "drive_url": "https://drive.google.com/file/d/1VqrOf4pBe7ahR22kgBT_mZuxOgPXJ07I/view?usp=sharing"
+    },
+    {
+      "id": "note10plus_f",
+      "title": "Note 10+/F",
+      "subtitle": "SM-N975F",
+      "badge": "A13 v2.0",
+      "size_label": "1.61 GB",
+      "file_name": "Lucas_for_Note10_SM-N975F_A13_v2.0_1Boot_1Click.zip",
+      "description": "Galaxy Note 10+ Global (Exynos 9825) • Android 13 • KSU v1.0.3 + SuSFS • 1Boot 1Click",
+      "drive_url": "https://drive.google.com/file/d/1grxDsEmsWXL6fqvZW1ejrG4wUismbGJu/view?usp=sharing"
+    },
+    {
+      "id": "note10plus5g_n",
+      "title": "Note 10+ 5G/N",
+      "subtitle": "SM-N976N",
+      "badge": "A13 v2.0",
+      "size_label": "1.62 GB",
+      "file_name": "Lucas_for_Note10_SM-N976N_A13_v2.0_1Boot_1Click.zip",
+      "description": "Galaxy Note 10+ 5G Korea (Exynos 9825) • Android 13 • KSU v1.0.3 + SuSFS • 1Boot 1Click",
+      "drive_url": "https://drive.google.com/file/d/1aJTOaFAHodzRgQlFiQXA8-m77gg7zKgU/view?usp=sharing"
+    },
+    {
+      "id": "note10plus5g_b",
+      "title": "Note 10+ 5G/B",
+      "subtitle": "SM-N976B",
+      "badge": "A13 v2.0",
+      "size_label": "1.62 GB",
+      "file_name": "Lucas_for_Note10_SM-N976B_A13_v2.0_1Boot_1Click.zip",
+      "description": "Galaxy Note 10+ 5G Global (Exynos 9825) • Android 13 • KSU v1.0.3 + SuSFS • 1Boot 1Click",
+      "drive_url": "https://drive.google.com/file/d/18uIPabbx92VFeisze34ykSwb1748W7av/view?usp=sharing"
     }
   ]
 }
