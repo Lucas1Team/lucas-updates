@@ -1,4 +1,4 @@
-<!-- [Update: 07/12/2026 17:53] Bo sung phan quyen chot phat hanh: chi phien SS chot OTA ban chinh 5S; luong phu chi chot Plug-in va cong tac. -->
+<!-- [Update: 22/12/2026 01:05] Cam tu day Plug-in/cong tac len R2/D1; chi day khi Sep noi "live cho khach" (giu 2 tuyen doc lap + DA TOI TAY KHACH/CHUA ONLINE). -->
 <!-- [Update: 04/11/2026 11:35]
 Tích hợp cấu hình Agent Memory (agentmemory) đồng bộ toàn hệ sinh thái -->
 
@@ -6,7 +6,7 @@ Tích hợp cấu hình Agent Memory (agentmemory) đồng bộ toàn hệ sinh 
 
 ## Phân Quyền Chốt Phát Hành (Bất Biến từ 07/12/2026)
 - **Chỉ phiên `SS`** (`HEAD Quater`, `c8a4e8fa-c925-4999-940d-a8f216ad2cd4`) được phép chốt phát hành manifest OTA bản chính `5S` (`lucas5s_clean_version.json`, `canary_clean_version.json`).
-- **Các luồng phụ** chỉ được chốt phát hành **Plug-in (`.lpkg`)** và **công tắc (`*_target`)** khi đạt kiểm chứng và được Sếp duyệt; mọi thay đổi Core `5S` bàn giao về `SS`.
+- **Các luồng phụ (tuyến #2 độc lập):** Plug-in (`.lpkg`) và công tắc (`*_target`) không chờ gom chung với Cockpit `5S`, **nhưng CẤM tự ý đẩy R2/D1 — chỉ đẩy khi Sếp nói `"live cho khách"`** (giữ `dek_wrapped`/`-AuditLiveDek`); báo cáo bắt buộc ghi rõ **`ĐÃ TỚI TAY KHÁCH`** hoặc **`CHƯA ONLINE`**. Mọi thay đổi Core `5S` bàn giao về `SS`.
 
 <!-- agentmemory:start -->
 ## Agent memory (agentmemory) & Cơ chế Tự Động Thiết Lập (Auto Bootstrap)
