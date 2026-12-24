@@ -37,5 +37,22 @@
       "SAFETY-GUARD.{0,12}Cảnh báo ROM đặc thù",
       "SW-BLOCKED\\s*\\((?:BRICK_TRAP_SEAL_DETECTED|SUPERPHONE_MOD_COMPANION_LOCKED|TIER_C_LOGA_ROM_COMPANION_ONLY)\\)"
     ]
+  },
+  {
+    "id": "ERR_RESTORE_GMS_MAJOR_MISMATCH_NO_CACHE",
+    "severity": "WARNING",
+    "category": "BACKUP",
+    "title": "Dừng Restore để bảo vệ tài khoản: Google Play Services máy đích khác đời bản sao lưu (thiếu cache GMS trên PC)",
+    "verdict": "KHÔNG PHẢI LỖI CRASH TOOL • CHỐT BẢO VỆ TÀI KHOẢN DO LỆCH ĐỜI GOOGLE PLAY SERVICES",
+    "root_cause": "• Phiên bản Google Play Services (GMS) trên điện thoại đích khác đời chính (major) so với bản GMS trong gói backup, đồng thời thư mục cache trên PC chưa có sẵn bộ cài GMS tương ứng để đồng bộ tự động.\n• RestoreEngine chủ động dừng khôi phục (chưa ghi đè dữ liệu) để tránh làm hỏng hoặc mất phiên đăng nhập tài khoản Google.\n• Lưu ý: nếu bạn đang muốn Backup máy Android 10 (không phải Khôi phục), hãy kiểm tra lại đúng nút Backup thay vì nút Khôi phục.",
+    "resolution": "1. Cập nhật Google Play Services trên máy đích lên đúng đời bản backup (hoặc bổ sung gói cài GMS đúng phiên bản & kiến trúc arm64-v8a vào cache PC theo thông báo log) rồi chạy Khôi phục lại.\n2. Nếu chỉ muốn sao lưu dữ liệu mới từ máy Android 10: chọn đúng máy rồi bấm nút Backup (không bấm Khôi phục).\n3. Nếu báo kèm lỗi chứng nhận CH Play (-100): chạy Cứu hộ -> Khám & Sửa Lỗi Tự Động (Doctor) hoặc Cứu Hộ CH Play & Billing sau khi đồng bộ GMS.",
+    "rescue_action_key": "DOCTOR",
+    "rescue_action_label": "Khám & Sửa Lỗi Tự Động (Doctor)",
+    "any_patterns": [
+      "GMS_MAJOR_MISMATCH_NO_CACHE",
+      "Cache PC chưa có bộ cài GMS",
+      "Google Play Services máy đích \\(\\d+\\) khác đời bản sao lưu \\(\\d+\\)",
+      "GMS máy đích \\(\\d+\\) khác đời bản sao lưu \\(\\d+\\)"
+    ]
   }
 ]
