@@ -54,5 +54,23 @@
       "Google Play Services máy đích \\(\\d+\\) khác đời bản sao lưu \\(\\d+\\)",
       "GMS máy đích \\(\\d+\\) khác đời bản sao lưu \\(\\d+\\)"
     ]
+  },
+  {
+    "id": "ERR_VPN_CONFLICT_BLOCKED_PROXY",
+    "severity": "WARNING",
+    "category": "NETWORK",
+    "title": "Xung đột VPN ngoài hoặc giao diện tun0 cũ khiến Tool/Plug-in tạm dừng gắn Proxy",
+    "verdict": "XUNG ĐỘT VPN NGOÀI / TUN0 • TẮT APP VPN NGOÀI HOẶC GỠ PROXY ĐỂ DỌN TUN0",
+    "root_cause": "• Thiết bị đang bật sẵn ứng dụng VPN/Proxy bên thứ ba (như NekoBox moe.nb4a, ExpressVPN, Clash, 1.1.1.1...) hoặc còn sót giao diện tun0 cũ.\n• Cả Core lẫn Plug-in (TikTok, Shopee, USApp, Mistplay, WePlay, ProxyHub) chủ động tạm dừng gắn Proxy để tránh xung đột mạng hoặc rò rỉ IP thật (không phải lỗi Tool hay lỗi Proxy nguồn chết).",
+    "resolution": "1. Mở điện thoại tắt hoàn toàn ứng dụng VPN/Proxy ngoài đang chạy (hoặc tắt Always-on VPN trong Cài đặt Mạng).\n2. Nếu vẫn kẹt tun0 cũ, bấm Gỡ Proxy hoặc Cứu Wi-Fi trên Tool để dọn sạch tun0.\n3. Sau khi tắt VPN ngoài, gắn lại Proxy hoặc chạy lại bước Gán Proxy trong Plug-in.",
+    "rescue_action_key": "",
+    "rescue_action_label": "",
+    "any_patterns": [
+      "đang bật sẵn\\s+(?:VPN\\s+ngo(?:a|à)i|App\\s+Proxy\\s+kh(?:a|á)c)",
+      "tạm dừng gắn Proxy để tránh (?:lỗi|xung đột)",
+      "May dang bat app VPN ngoai nen xung dot voi Proxy",
+      "(?:Chua tat duoc hoan toan VPN ngoai|Khong tat duoc VPN/app Proxy ngoai)",
+      "(?:Đang|Phát hiện)\\s+chạy\\s+chồng\\s+Proxy\\s+LUCAS\\s*\\+\\s*app\\s+VPN\\s+ngoài"
+    ]
   }
 ]
