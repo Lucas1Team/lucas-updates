@@ -1,0 +1,262 @@
+{
+  "schema_version": 3,
+  "generated_at": "2026-12-01T17:00:00Z",
+  "product": "LUCAS 5S NEW",
+  "version": "5.2.0",
+  "isolated_prefix": "Resources/core_v52_lpak2/",
+  "excluded_legacy": [
+    "dev_diag.dat",
+    "drv_cert_01.dat",
+    "drv_cert_02.dat",
+    "drv_cert_03.dat",
+    "poleds_runtime.pak"
+  ],
+  "assets": {
+    "adb_runtime.zip": {
+      "path": "adb_runtime.zip",
+      "sha256": "29f445970b4d893f52fc5f960a9c0831f5d8c35ba738a96d5c564fb1f949d8d5",
+      "min_bytes": 2600413,
+      "size": 2889348
+    },
+    "proxy_engine_runtime.zip": {
+      "path": "proxy_engine_runtime.zip",
+      "url": "https://github.com/Lucas1Team/lucas-updates/releases/download/runtime-assets-v1/proxy_engine_runtime.zip",
+      "sha256": "dce90f01852a3cae69af1e92d410be57d0e5ccc0c87e0f7ec367e25721c7e76f",
+      "min_bytes": 25083691,
+      "size": 27870768
+    },
+    "scrcpy_runtime.zip": {
+      "path": "scrcpy_runtime.zip",
+      "sha256": "36451fabfa6617cc34a40a8ea43743d70f419e253cb78ec495c2772cd412acf9",
+      "min_bytes": 6184540,
+      "size": 6871712
+    },
+    "Resources/core/bbx_x64.bin": {
+      "path": "Resources/core/bbx_x64.bin",
+      "sha256": "edfe2efbb0f79d6369ceb32fbc8935be2d91af8331872d25be8418d883901e30",
+      "min_bytes": 1897121,
+      "size": 2107913,
+      "url": "https://raw.githubusercontent.com/Lucas1Team/lucas-updates/main/Resources/core_v52_lpak2/bbx_x64.bin",
+      "format": "lpak2",
+      "key_id": "v2"
+    },
+    "Resources/core/box_adb_keys.dat": {
+      "path": "Resources/core/box_adb_keys.dat",
+      "sha256": "079bb3ea8109ed94b92878f074ed7a58d3415078deefe396b344f039633f5361",
+      "min_bytes": 1966,
+      "size": 2185,
+      "url": "https://raw.githubusercontent.com/Lucas1Team/lucas-updates/main/Resources/core_v52_lpak2/box_adb_keys.dat",
+      "format": "lpak2",
+      "key_id": "v2"
+    },
+    "Resources/core/drv_patch_lvl.dat": {
+      "path": "Resources/core/drv_patch_lvl.dat",
+      "sha256": "f2099f0eeccd6cecb5466fec99adff88080d31f7e082df2a72c0939b8b2705d1",
+      "min_bytes": 72,
+      "size": 73,
+      "url": "https://raw.githubusercontent.com/Lucas1Team/lucas-updates/main/Resources/core_v52_lpak2/drv_patch_lvl.dat",
+      "format": "lpak2",
+      "key_id": "v2"
+    },
+    "Resources/core/hma_mod_05.dat": {
+      "path": "Resources/core/hma_mod_05.dat",
+      "url": "https://raw.githubusercontent.com/Lucas1Team/lucas-updates/main/Resources/core_v52_lpak2/hma_mod_05.dat",
+      "sha256": "904e5eb84913391ce39ddf475aeda151b0b5eb772562035f862a2bd0e5271b06",
+      "min_bytes": 2337833,
+      "size": 2597593,
+      "format": "lpak2",
+      "key_id": "v2"
+    },
+    "Resources/core/kbd_drv.sys": {
+      "path": "Resources/core/kbd_drv.sys",
+      "sha256": "9964d727439ca79f53721f8a89e3b9e94a19232fbe39965e6faad046e609085b",
+      "min_bytes": 15689,
+      "size": 17433,
+      "url": "https://raw.githubusercontent.com/Lucas1Team/lucas-updates/main/Resources/core_v52_lpak2/kbd_drv.sys",
+      "format": "lpak2",
+      "key_id": "v2"
+    },
+    "Resources/core/kit_core.dat": {
+      "path": "Resources/core/kit_core.dat",
+      "sha256": "a218442aaa56d70723bbe3c8ba9571fbbfe26803acad825a36d14a76d3da10a5",
+      "min_bytes": 11493641,
+      "size": 12770713,
+      "url": "https://raw.githubusercontent.com/Lucas1Team/lucas-updates/main/Resources/core_v52_lpak2/kit_core.dat",
+      "format": "lpak2",
+      "key_id": "v2"
+    },
+    "Resources/core/ksu_mgr.dat": {
+      "path": "Resources/core/ksu_mgr.dat",
+      "sha256": "ab5892c4a36bd3e8c39ea86980a5ddd3f8112d05bdfa4fae01a3c0c4e54f000e",
+      "min_bytes": 6811827,
+      "size": 7568697,
+      "url": "https://raw.githubusercontent.com/Lucas1Team/lucas-updates/main/Resources/core_v52_lpak2/ksu_mgr.dat",
+      "format": "lpak2",
+      "key_id": "v2"
+    },
+    "Resources/core/ksu_mgr_legacy.dat": {
+      "path": "Resources/core/ksu_mgr_legacy.dat",
+      "sha256": "32adf694447d342d09978ec0a46da57f6afa4d6c51d01cc5dd6b8b12ec18a12b",
+      "min_bytes": 7610048,
+      "size": 8455609,
+      "url": "https://raw.githubusercontent.com/Lucas1Team/lucas-updates/main/Resources/core_v52_lpak2/ksu_mgr_legacy.dat",
+      "format": "lpak2",
+      "key_id": "v2"
+    },
+    "Resources/core/ksun_mgr.dat": {
+      "path": "Resources/core/ksun_mgr.dat",
+      "sha256": "074b9aac2164742bda5a37edb14f672cdce1653ee7873742413cf502870e2c82",
+      "min_bytes": 16075692,
+      "size": 17861881,
+      "url": "https://raw.githubusercontent.com/Lucas1Team/lucas-updates/main/Resources/core_v52_lpak2/ksun_mgr.dat",
+      "format": "lpak2",
+      "key_id": "v2"
+    },
+    "Resources/core/lc_engine.pak": {
+      "path": "Resources/core/lc_engine.pak",
+      "url": "https://raw.githubusercontent.com/Lucas1Team/lucas-updates/main/Resources/core_v52_lpak2/lc_engine.pak",
+      "sha256": "9256879ccb01cafadc0835c3c3a1fa956d384ce5cc48aeb4052e9cf698ec2d1d",
+      "min_bytes": 2264120,
+      "size": 2515689,
+      "format": "lpak2",
+      "key_id": "v2"
+    },
+    "Resources/core/mcore_svc.dat": {
+      "path": "Resources/core/mcore_svc.dat",
+      "sha256": "f50917697197389e56832d8f77cba174391cd4a713e532eb3f55bc16f346e816",
+      "min_bytes": 10452536,
+      "size": 11613929,
+      "url": "https://raw.githubusercontent.com/Lucas1Team/lucas-updates/main/Resources/core_v52_lpak2/mcore_svc.dat",
+      "format": "lpak2",
+      "key_id": "v2"
+    },
+    "Resources/core/net_guard_cfg.dat": {
+      "path": "Resources/core/net_guard_cfg.dat",
+      "url": "https://raw.githubusercontent.com/Lucas1Team/lucas-updates/main/Resources/core_v52_lpak2/net_guard_cfg.dat",
+      "sha256": "5bf7d4956124515fe46f90db7f650839fc2832c539dd931d4206f3acada55843",
+      "min_bytes": 2384,
+      "size": 2649,
+      "format": "lpak2",
+      "key_id": "v2"
+    },
+    "Resources/core/net_sock.dat": {
+      "path": "Resources/core/net_sock.dat",
+      "sha256": "bd60b68f4923094b9f265316c7e71bbea70afdc4ca127af718a15a0c3d0aa869",
+      "min_bytes": 1381428,
+      "size": 1534921,
+      "url": "https://raw.githubusercontent.com/Lucas1Team/lucas-updates/main/Resources/core_v52_lpak2/net_sock.dat",
+      "format": "lpak2",
+      "key_id": "v2"
+    },
+    "Resources/core/pif_classes.dex": {
+      "path": "Resources/core/pif_classes.dex",
+      "sha256": "ea5367fd249f9a01a3c197c1d3968802e2fcb6cba26516c2a72efd32fae464c2",
+      "min_bytes": 49083,
+      "size": 54537,
+      "url": "https://raw.githubusercontent.com/Lucas1Team/lucas-updates/main/Resources/core_v52_lpak2/pif_classes.dex",
+      "format": "lpak2",
+      "key_id": "v2"
+    },
+    "Resources/core/pif_mod_04.dat": {
+      "path": "Resources/core/pif_mod_04.dat",
+      "sha256": "cc7ca0b841d87596a32fbeb6c86df5a3914be33ce3e2f5e48132e274df3d8f9b",
+      "min_bytes": 312416,
+      "size": 347129,
+      "url": "https://raw.githubusercontent.com/Lucas1Team/lucas-updates/main/Resources/core_v52_lpak2/pif_mod_04.dat",
+      "format": "lpak2",
+      "key_id": "v2"
+    },
+    "Resources/core/poleds_core.bin": {
+      "path": "Resources/core/poleds_core.bin",
+      "sha256": "fa121e3df1a70df3b5efcc48cf3b27772672e9cbf2b06f23863a9a0bd4fb2ba0",
+      "min_bytes": 2215908,
+      "size": 2462121,
+      "url": "https://raw.githubusercontent.com/Lucas1Team/lucas-updates/main/Resources/core_v52_lpak2/poleds_core.bin",
+      "format": "lpak2",
+      "key_id": "v2"
+    },
+    "Resources/core/poleds_mgr.pak": {
+      "path": "Resources/core/poleds_mgr.pak",
+      "sha256": "af48263323b6d3febb411871fe30460413562d38c222235cb2b3e2a3789a5ae9",
+      "min_bytes": 2458001,
+      "size": 2731113,
+      "url": "https://raw.githubusercontent.com/Lucas1Team/lucas-updates/main/Resources/core_v52_lpak2/poleds_mgr.pak",
+      "format": "lpak2",
+      "key_id": "v2"
+    },
+    "Resources/core/redsocks_arm32.bin": {
+      "path": "Resources/core/redsocks_arm32.bin",
+      "sha256": "3aaba2a595f0421fbeac0576cb2bde6a3e032b1cd52202640cd7265404220ba2",
+      "min_bytes": 79452,
+      "size": 88281,
+      "url": "https://raw.githubusercontent.com/Lucas1Team/lucas-updates/main/Resources/core_v52_lpak2/redsocks_arm32.bin",
+      "format": "lpak2",
+      "key_id": "v2"
+    },
+    "Resources/core/rprop_x64.bin": {
+      "path": "Resources/core/rprop_x64.bin",
+      "sha256": "04d19a9d65104bd5311422b34fa02c37fa3e2037794a7509c6421d6690a2b374",
+      "min_bytes": 278518,
+      "size": 309465,
+      "url": "https://raw.githubusercontent.com/Lucas1Team/lucas-updates/main/Resources/core_v52_lpak2/rprop_x64.bin",
+      "format": "lpak2",
+      "key_id": "v2"
+    },
+    "Resources/core/rprop_x86.bin": {
+      "path": "Resources/core/rprop_x86.bin",
+      "sha256": "8804c7e5801d46c7ddfc17047f31b6906babec69b3d06e29d1367bb8f139441f",
+      "min_bytes": 175688,
+      "size": 195209,
+      "url": "https://raw.githubusercontent.com/Lucas1Team/lucas-updates/main/Resources/core_v52_lpak2/rprop_x86.bin",
+      "format": "lpak2",
+      "key_id": "v2"
+    },
+    "Resources/core/sham_mod_02.dat": {
+      "path": "Resources/core/sham_mod_02.dat",
+      "sha256": "97bfe453aa0473004c00dd5c26f3b99005fb85c8cfdcd43a2bc0bba2f820c4dd",
+      "min_bytes": 5871608,
+      "size": 6524009,
+      "url": "https://raw.githubusercontent.com/Lucas1Team/lucas-updates/main/Resources/core_v52_lpak2/sham_mod_02.dat",
+      "format": "lpak2",
+      "key_id": "v2"
+    },
+    "Resources/core/sql_drv.bin": {
+      "path": "Resources/core/sql_drv.bin",
+      "sha256": "629678c777d4badf1d28ed18ef9488784168c4eb4049764db1f0780ead08b2d5",
+      "min_bytes": 638705,
+      "size": 709673,
+      "url": "https://raw.githubusercontent.com/Lucas1Team/lucas-updates/main/Resources/core_v52_lpak2/sql_drv.bin",
+      "format": "lpak2",
+      "key_id": "v2"
+    },
+    "Resources/core/trky_mod_03.dat": {
+      "path": "Resources/core/trky_mod_03.dat",
+      "sha256": "09cff9e7eb094e77bdc47554676d8519b6afd3cc9fa506961bcbcfde43c65926",
+      "min_bytes": 2553588,
+      "size": 2837321,
+      "url": "https://raw.githubusercontent.com/Lucas1Team/lucas-updates/main/Resources/core_v52_lpak2/trky_mod_03.dat",
+      "format": "lpak2",
+      "key_id": "v2"
+    },
+    "Resources/core/vpn_dlg.dat": {
+      "path": "Resources/core/vpn_dlg.dat",
+      "sha256": "ff4c350262947c1edc44b954a4535936143d49a0e3315d357ae332ece8b1f181",
+      "min_bytes": 162900,
+      "size": 181001,
+      "url": "https://raw.githubusercontent.com/Lucas1Team/lucas-updates/main/Resources/core_v52_lpak2/vpn_dlg.dat",
+      "format": "lpak2",
+      "key_id": "v2"
+    },
+    "Resources/core/zyg_mod_01.dat": {
+      "path": "Resources/core/zyg_mod_01.dat",
+      "sha256": "c8d132daf8b457b0eac52a3fc3f595e49ba4086d35f423c956717a2a9a9885f5",
+      "min_bytes": 5974683,
+      "size": 6638537,
+      "url": "https://raw.githubusercontent.com/Lucas1Team/lucas-updates/main/Resources/core_v52_lpak2/zyg_mod_01.dat",
+      "format": "lpak2",
+      "key_id": "v2"
+    }
+  },
+  "asset_format": "lpak2",
+  "asset_key_id": "v2"
+}
